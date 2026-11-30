@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-11-30 15:01 · design-context · ae67dca
+**What:** The illustration-drawing skill can now work inside Slack and other chat threads. It renders a numbered picture of each round of drawings, plus a detail card for any one of them, so people reply with numbers instead of opening a local viewer.
+**Why it matters:** The skill's viewer only worked for someone sitting at the machine holding the files, which ruled out anyone collaborating from a thread. Now the same pick-by-number loop works anywhere you can post an image. Internal Zapier tooling, so not one to post about.
+**Shareable:** no
+**Tags:** #new-feature #ai #zapier #dx
+_5 files changed, 296 insertions(+), 6 deletions(-) · branch `main`_
+status: enriched
+
 ## 2026-11-25 15:49 · ztwalsh.com · 85db4ad
 **What:** Set the hero name in the headline's own heavy italic, tilted to match, with more room under it. Gave the page menu a faint drop shadow and moved a story's closing buttons below its last paragraph.
 **Why it matters:** The cream menu was melting into the giant cream letters behind it. A shadow in the page's color fixed both themes on paper, but it glowed white around the dark menu, so a plain dark shadow won.
