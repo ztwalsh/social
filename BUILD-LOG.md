@@ -16,9 +16,9 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-01 22:59 · ztwalsh.com · a843c27
+## 2026-12-01 22:59 · ztwalsh.com · a843c27, 25b57b2
 **What:** Swapped the homemade markdown ticket queue on the portfolio site for Cloving, an open-source "software factory" that drives Claude Code. Tickets are now GitHub issues: label one `cloving: ready` and Cloving builds it in its own work folder, has a second Claude turn review it, opens a PR and then waits for a person to approve the merge. The old `tickets/` folder, the 600-line queue script and its launchd job are gone.
-**Why it matters:** The old queue had got "squirrely": its state drifted out of sync and runs stalled, so it stopped getting used. Moving tickets to GitHub puts the whole record (what was asked, the discussion, the PR) in the cloud instead of in markdown files on one laptop. The merge stays behind a human yes, because merging to main deploys the live site. Setup had its snags: Node 24, rewriting the workflow's tests for non-default choices, and a busy laptop tripping Cloving's load guard.
+**Why it matters:** The old queue had got "squirrely": its state drifted out of sync and runs stalled, so it stopped getting used. Moving tickets to GitHub puts the whole record (what was asked, the discussion, the PR) in the cloud instead of in markdown files on one laptop. The merge stays behind a human yes, because merging to main deploys the live site. Setup had its snags: Node 24, rewriting the workflow's tests for non-default choices, a busy laptop tripping Cloving's load guard, and a run waiting for approval holding the only queue lane (now three lanes, one working).
 **Shareable:** yes. Capture the Cloving watch page mid-run, a GitHub issue with the `cloving: ready` label, the PR it opened, and the approval prompt.
 **Tags:** #ai #automation #workflow #claude-code
 _54 files changed, 6515 insertions(+), 727 deletions(-) · branch `cloving-setup`_
