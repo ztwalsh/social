@@ -16,6 +16,30 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-01 22:59 · ztwalsh.com · a843c27
+**What:** Swapped the homemade markdown ticket queue on the portfolio site for Cloving, an open-source "software factory" that drives Claude Code. Tickets are now GitHub issues: label one `cloving: ready` and Cloving builds it in its own work folder, has a second Claude turn review it, opens a PR and then waits for a person to approve the merge. The old `tickets/` folder, the 600-line queue script and its launchd job are gone.
+**Why it matters:** The old queue had got "squirrely": its state drifted out of sync and runs stalled, so it stopped getting used. Moving tickets to GitHub puts the whole record (what was asked, the discussion, the PR) in the cloud instead of in markdown files on one laptop. The merge stays behind a human yes, because merging to main deploys the live site. Setup had its snags: Node 24, rewriting the workflow's tests for non-default choices, and a busy laptop tripping Cloving's load guard.
+**Shareable:** yes. Capture the Cloving watch page mid-run, a GitHub issue with the `cloving: ready` label, the PR it opened, and the approval prompt.
+**Tags:** #ai #automation #workflow #claude-code
+_54 files changed, 6515 insertions(+), 727 deletions(-) · branch `cloving-setup`_
+status: enriched
+
+## 2026-12-01 22:52 · assistantOS · d43681c
+**What:** assistantOS has its own logo now: a circle cut once on a lean, solid on one side and an open ring on the other. It replaces the placeholder "A" badge at the top of the sidebar rail and the default Vite favicon in the browser tab. It came out of two rounds of drawing, 60 marks and then 33 grown from two picks, all browsable in a small viewer that also exports the artwork.
+**Why it matters:** The app had been wearing a letter in a circle and the stock favicon of its build tool since day one, which is the tell of a side project nobody has named properly. The mark is one flat shape in the app's own ink colour, so it sits inside the quiet Linen look instead of adding colour to it, and it still reads at favicon size. The process is the interesting part: 93 candidates, picked by number, with the whole lineage kept.
+**Shareable:** yes — the final mark large, the round 1 grid of 60 and the round 2 grid of 33 it grew from, and a before/after of the sidebar rail and browser tab.
+**Tags:** #design #ui #polish #ai
+_20 files changed, 17368 insertions(+), 4 deletions(-) · branch `new-logo`_
+status: enriched
+
+## 2026-11-30 17:33 · design-context · 12a1a8f
+**What:** Built an experiment testing whether showing AI design reviewers a few example pages of good Zapier design makes them better judges than written rules alone. AI judges scored eight real Zapier pages with and without the examples, and a side-by-side viewer shows both sets of findings for each page.
+**Why it matters:** With only the written rules, every judge gave every page an 8 and found nothing wrong with how it looked. With the examples, the scores spread from 5 to 8 and the judges agreed on specific problems, like a violet button system and card-stacked lists. Rewording one guideline (about the navigation rail) moved two pages by two points, so the guidance can be tuned and re-measured. Internal Zapier work, so not one to post about.
+**Shareable:** no
+**Tags:** #ai #design #zapier #experiment
+_352 files changed, 13607 insertions(+) · branch `zinnia-canon-eval`_
+status: enriched
+
 ## 2026-11-30 15:01 · design-context · ae67dca
 **What:** The illustration-drawing skill can now work inside Slack and other chat threads. It renders a numbered picture of each round of drawings, plus a detail card for any one of them, so people reply with numbers instead of opening a local viewer.
 **Why it matters:** The skill's viewer only worked for someone sitting at the machine holding the files, which ruled out anyone collaborating from a thread. Now the same pick-by-number loop works anywhere you can post an image. Internal Zapier tooling, so not one to post about.
