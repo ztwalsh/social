@@ -16,6 +16,13 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-02 21:49 · ztwalsh.com · a79d302, a5d5206
+**What:** Gave Cloving's automatic code review the site's own rulebook. Every review now follows a reviewer written from the repo's design doc and decision log: ink and paper only, two Krause styles, nothing moves without a reduced-motion fallback, no licensed font files in git. A test commit that added a yellow, bold-Krause, endlessly spinning banner was sent back with each broken rule quoted; a clean commit was accepted.
+**Why it matters:** An AI reviewer that only checks "did it do the ticket" will happily approve work that's off-brand. This one can only fail work against rules a human actually wrote down, so it enforces taste you've already decided on without inventing its own.
+**Shareable:** yes. Capture the review's "Review verdict: change" report quoting DESIGN.md next to the sloppy diff.
+**Tags:** #ai-agents #code-review #cloving #design-systems
+status: enriched
+
 ## 2026-12-01 22:59 · ztwalsh.com · a843c27, 25b57b2, 6bcf995, e70be1a
 **What:** Swapped the homemade markdown ticket queue on the portfolio site for Cloving, an open-source "software factory" that drives Claude Code. Tickets are now GitHub issues: label one `cloving: ready` and Cloving builds it in its own work folder, has a second Claude turn review it, opens a PR and then waits for a person to approve the merge. The old `tickets/` folder, the 600-line queue script and its launchd job are gone.
 **Why it matters:** The old queue had got "squirrely": its state drifted out of sync and runs stalled, so it stopped getting used. Moving tickets to GitHub puts the whole record (what was asked, the discussion, the PR) in the cloud instead of in markdown files on one laptop. The merge stays behind a human yes, because merging to main deploys the live site. Setup had its snags: Node 24, rewriting the workflow's tests for non-default choices, a busy laptop tripping Cloving's load guard, and a run waiting for approval holding the only queue lane (now three lanes, one working).
