@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 12:46 · assistantOS · b95cc8b
+**What:** Queued the next big assistantOS project for the agent that builds it (Cloving): a testing safety net in five GitHub issues (unit tests, a split-up server, API tests against a fake notes vault, browser smoke tests, and one check that gates every merge). Making the notes vault a working memory (people, topics, commitments, meeting prep) comes after.
+**Why it matters:** The agent was merging code that only had to compile; nothing checked the app still worked. Before handing it bigger projects, it needs a way to catch its own mistakes. Worth a post when the first issues land: "I made my coding agent build its own guardrails first".
+**Shareable:** no (not yet: the issues are queued, nothing built)
+**Tags:** #agents #cloving #testing #assistantos
+_1 file changed, 12 insertions(+) · branch `main`_
+status: enriched
+
 ## 2026-12-03 12:23 · assistantOS · 1a6ba55
 **What:** assistantOS now runs itself: a macOS LaunchAgent starts it at login and keeps it up, and a small runner restarts the API whenever it crashes or its code changes. No more opening a terminal to start the dashboard.
 **Why it matters:** A personal dashboard is only useful if it's there when you look. It also turned up a macOS quirk worth knowing: watching a file reports an event when the file is merely read, so a naive "restart on change" loop restarts itself forever.
