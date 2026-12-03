@@ -16,13 +16,13 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-03 09:30 · assistantOS · 245027c
-**What:** Replace the markdown ticket queue with Cloving
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_70 files changed, 6498 insertions(+), 1636 deletions(-) · branch `main`_
-status: stub
+## 2026-12-03 09:30 · assistantOS · 245027c, 0103e89
+**What:** assistantOS is now built by Cloving, the same way my website is. Label a GitHub issue `cloving: ready`, and an agent builds it, a second Claude turn reviews it against the repo's own rules (code, design and UX reviewers), and I approve the merge. The old home-made markdown ticket queue and its launchd script are gone.
+**Why it matters:** assistantOS is the dashboard I use to run Cloving across my repos, and now it's built by Cloving too, so every rough edge in the loop shows up in the tool I use every day. One queue for everything instead of a bespoke script per repo.
+**Shareable:** yes: an issue labelled `cloving: ready` turning into a reviewed PR, seen from the assistantOS Projects view
+**Tags:** #agents #cloving #assistantos #workflow
+_71 files changed, 6510 insertions(+), 1636 deletions(-) · branch `main`_
+status: enriched
 
 ## 2026-12-03 09:15 · assistantOS · 3fabdc1
 **What:** assistantOS got an Inbox: one list of everything across my repos that's waiting on me (agent builds that need approval, open pull requests, GitHub review requests and mentions), and I can act on each one in place: approve or send back the agent's work, comment, merge, or mark it done.
