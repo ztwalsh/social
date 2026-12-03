@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 09:15 · assistantOS · 3fabdc1
+**What:** assistantOS got an Inbox: one list of everything across my repos that's waiting on me (agent builds that need approval, open pull requests, GitHub review requests and mentions), and I can act on each one in place: approve or send back the agent's work, comment, merge, or mark it done.
+**Why it matters:** With agents opening PRs across a dozen repos, the bottleneck is me noticing what's waiting. Now it's one place with a count in the sidebar, and merging is safe by default: it only merges the exact commit I looked at, so a late push can't slip in.
+**Shareable:** yes: the Inbox with a PR open beside the list, and the rail badge
+**Tags:** #new-feature #agents #assistantos #ui
+_branch `inbox` · PR #22_
+status: enriched
+
 ## 2026-12-03 07:30 · assistantOS · 08e6110
 **What:** assistantOS's Projects screen now runs Cloving, the agent that builds the site's GitHub issues: a live board (backlog, queued, building, needs you, done) where I write a ticket, queue it, read what the build and the review said, and send it back or approve the merge without leaving the app.
 **Why it matters:** The agent loop used to live in a terminal and GitHub tabs. Now the one decision that's actually mine, ship it or send it back, sits in a single sheet with both summaries side by side. The first ticket went from "write it" to "waiting on me" in about two minutes.
