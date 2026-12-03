@@ -17,12 +17,12 @@ Entry format lives in
 <!-- entries below -->
 
 ## 2026-12-03 12:23 · assistantOS · 1a6ba55
-**What:** Always-on local server: a LaunchAgent and a self-restarting API
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
+**What:** assistantOS now runs itself: a macOS LaunchAgent starts it at login and keeps it up, and a small runner restarts the API whenever it crashes or its code changes. No more opening a terminal to start the dashboard.
+**Why it matters:** A personal dashboard is only useful if it's there when you look. It also turned up a macOS quirk worth knowing: watching a file reports an event when the file is merely read, so a naive "restart on change" loop restarts itself forever.
+**Shareable:** no
+**Tags:** #devtools #macos #assistantos
 _3 files changed, 92 insertions(+) · branch `main`_
-status: stub
+status: enriched
 
 ## 2026-12-03 12:18 · assistantOS · 862ac7e
 **What:** The Slack alert settings in assistantOS's Automations page moved out of a sentence under the title and into a small bell button that opens a settings dialog; the bell gets a red dot when alerts aren't getting through.
