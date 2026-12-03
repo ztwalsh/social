@@ -16,6 +16,30 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 07:30 · assistantOS · 08e6110
+**What:** assistantOS's Projects screen now runs Cloving, the agent that builds the site's GitHub issues: a live board (backlog, queued, building, needs you, done) where I write a ticket, queue it, read what the build and the review said, and send it back or approve the merge without leaving the app.
+**Why it matters:** The agent loop used to live in a terminal and GitHub tabs. Now the one decision that's actually mine, ship it or send it back, sits in a single sheet with both summaries side by side. The first ticket went from "write it" to "waiting on me" in about two minutes.
+**Shareable:** yes: the board with a card in Needs you, and the review sheet open
+**Tags:** #new-feature #agents #assistantos #ui
+_branch `cloving-projects` · PR open_
+status: enriched
+
+## 2026-12-03 07:24 · ztwalsh.com · a8b8f4e
+**What:** A resume page for the site: the whole career as one lower-case first-person paragraph where each role opens in place, with a "year dial" underneath showing how busy each year was. A one-page PDF prints from the same data in the site's type.
+**Why it matters:** Resumes are usually the least-designed thing a designer owns. This one reads like the rest of the site, and the PDF can't drift from the page because both come from one file.
+**Shareable:** yes: the paragraph with a role opened, the year dial, and the PDF beside the page
+**Tags:** #new-feature #portfolio #typography #ui
+_14 files changed, 765 insertions(+), 20 deletions(-) · branch `resume-page`_
+status: enriched
+
+## 2026-12-02 23:00 · ztwalsh.com · f52f6d6, 5bf86cc
+**What:** Cloving's first end-to-end ticket: it cleared unused catch variables in a script, I sent it back once asking it to finish the file, and it did.
+**Why it matters:** Minor lint cleanup; the interesting part is the send-back loop working, which is covered in the assistantOS entry.
+**Shareable:** no
+**Tags:** #bugfix #agents
+_2 commits, branch `cloving/task-7bae91c6b867` · merged in #31_
+status: enriched
+
 ## 2026-12-02 22:39 · assistantOS · 4035b72, 3e2ed0f, 04ce338
 **What:** Three things landed in assistantOS, my personal dashboard. The warm, monochrome "Linen" look is now the default, with a new icon set, and the unused Kanban board is gone. The logo changed to a disc cut level into three bands, with a colour version that reads as a sun (yellow, orange, brick). And the repo now has a `brain/` folder: what the product is, its design principles, and every design decision with the reason I gave, or "No reason given." when I gave none.
 **Why it matters:** The brain folder is the part worth noticing. Agents working on the app now read the same record of past decisions before they touch anything, so a choice like "never use the inline logo lockup" survives past the chat it was made in. Writing it up also showed how many of my decisions had no recorded reason at all.
