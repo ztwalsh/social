@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 11:02 · assistantOS · 71d97eb
+**What:** Redesigned the cards in two parts of assistantOS, the build-log feed and the Zapier health dashboard, as one family: a white tile with a single state icon, the time, a title and two lines. Everything else (commits, stats, success rates) moved behind a tap. It came out of two brainstorm rounds of 16 options, the second taking cues from Airbnb's settings grid, Asana's board and incident.io.
+**Why it matters:** Both screens were walls of badges, labels and metric grids. Now one glance says what state each thing is in (a check, a pencil, a camera, a red exclamation), and the two screens look like they belong to the same app. It's also a nice example of brainstorming with an agent: picking from screenshots, not specs.
+**Shareable:** yes: before/after of the Social feed and the zap grid, and the brainstorm playground with both passes
+**Tags:** #ui #polish #design #assistantos
+_106 files changed, 6353 insertions(+), 168 deletions(-) · branch `main` (most of it the brainstorm playground)_
+status: enriched
+
 ## 2026-12-03 09:30 · assistantOS · 245027c, 0103e89
 **What:** assistantOS is now built by Cloving, the same way my website is. Label a GitHub issue `cloving: ready`, and an agent builds it, a second Claude turn reviews it against the repo's own rules (code, design and UX reviewers), and I approve the merge. The old home-made markdown ticket queue and its launchd script are gone.
 **Why it matters:** assistantOS is the dashboard I use to run Cloving across my repos, and now it's built by Cloving too, so every rough edge in the loop shows up in the tool I use every day. One queue for everything instead of a bespoke script per repo.
