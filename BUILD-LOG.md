@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 11:36 · assistantOS · 042f6bf
+**What:** Took the pure white out of assistantOS's light mode: cards, tables and menus are now a soft off-white one step above the warm linen background, the way dark mode already worked. And every page title now comes from one shared style, so Inbox stopped being the one lighter headline.
+**Why it matters:** Pure white on a warm background looked heavy and boxy; the off-white lets the shadow do the lifting and the whole app reads calmer. The title fix is the boring kind of design work that makes an app feel finished: one rule, written once, instead of six slightly different copies.
+**Shareable:** yes: before/after of the Knowledge page in light mode (white vs off-white cards)
+**Tags:** #polish #ui #design #assistantos
+_10 files changed, 57 insertions(+), 22 deletions(-) · branch `main`_
+status: enriched
+
 ## 2026-12-03 11:02 · assistantOS · 71d97eb, 599de4c, 84981c6
 **What:** Redesigned the cards across assistantOS as one family: the build-log feed, the Zapier health dashboard, and both kanban boards in Projects. Each card is a white tile with a single state icon, a quiet number or time, a title and a line or two. Everything else (commits, stats, success rates) moved behind a tap, and on the narrow kanban columns the tile gets a smaller icon and a tighter top so more cards fit. It came out of two brainstorm rounds of 16 options, the second taking cues from Airbnb's settings grid, Asana's board and incident.io.
 **Why it matters:** These screens were walls of badges, labels and metric grids. Now one glance says what state each thing is in (a check, a pencil, a camera, a red exclamation), and the icon means the same thing on every screen, so the app finally looks like one product. It's also a nice example of brainstorming with an agent: picking from screenshots, not specs.
