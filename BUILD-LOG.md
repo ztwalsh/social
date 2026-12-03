@@ -16,12 +16,12 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-03 11:02 · assistantOS · 71d97eb
-**What:** Redesigned the cards in two parts of assistantOS, the build-log feed and the Zapier health dashboard, as one family: a white tile with a single state icon, the time, a title and two lines. Everything else (commits, stats, success rates) moved behind a tap. It came out of two brainstorm rounds of 16 options, the second taking cues from Airbnb's settings grid, Asana's board and incident.io.
-**Why it matters:** Both screens were walls of badges, labels and metric grids. Now one glance says what state each thing is in (a check, a pencil, a camera, a red exclamation), and the two screens look like they belong to the same app. It's also a nice example of brainstorming with an agent: picking from screenshots, not specs.
-**Shareable:** yes: before/after of the Social feed and the zap grid, and the brainstorm playground with both passes
+## 2026-12-03 11:02 · assistantOS · 71d97eb, 599de4c
+**What:** Redesigned the cards across assistantOS as one family: the build-log feed, the Zapier health dashboard, and both kanban boards in Projects. Each card is a white tile with a single state icon, a quiet number or time, a title and a line or two. Everything else (commits, stats, success rates) moved behind a tap. It came out of two brainstorm rounds of 16 options, the second taking cues from Airbnb's settings grid, Asana's board and incident.io.
+**Why it matters:** These screens were walls of badges, labels and metric grids. Now one glance says what state each thing is in (a check, a pencil, a camera, a red exclamation), and the icon means the same thing on every screen, so the app finally looks like one product. It's also a nice example of brainstorming with an agent: picking from screenshots, not specs.
+**Shareable:** yes: before/after of the Social feed, the zap grid and a Projects board, and the brainstorm playground with both passes
 **Tags:** #ui #polish #design #assistantos
-_106 files changed, 6353 insertions(+), 168 deletions(-) · branch `main` (most of it the brainstorm playground)_
+_113 files changed, 6500 insertions(+), 254 deletions(-) · branch `main` (most of it the brainstorm playground)_
 status: enriched
 
 ## 2026-12-03 09:30 · assistantOS · 245027c, 0103e89
