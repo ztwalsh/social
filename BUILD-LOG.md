@@ -16,6 +16,20 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-02 22:39 · assistantOS · 04ce338, 3e2ed0f, 4035b72
+**What:** Three things landed in assistantOS, my personal dashboard. The warm, monochrome "Linen" look is now the default, with a new icon set, and the unused Kanban board is gone. The logo changed to a disc cut level into three bands, with a colour version that reads as a sun (yellow, orange, brick). And the repo now has a `brain/` folder: what the product is, its design principles, and every design decision with the reason I gave, or "No reason given." when I gave none.
+**Why it matters:** The brain folder is the part worth noticing. Agents working on the app now read the same record of past decisions before they touch anything, so a choice like "never use the inline logo lockup" survives past the chat it was made in. Writing it up also showed how many of my decisions had no recorded reason at all.
+**Shareable:** yes. Capture the sun logo beside the one-colour mark, and the logo decision entries in `brain/decisions/brand.md` showing the "No reason given." lines.
+**Tags:** #design #logo #ai-agents #memory #polish
+status: enriched
+
+## 2026-12-02 22:27 · skills · b8cf3b1
+**What:** Published two skills from my work notes setup. process-transcript takes meeting transcripts from Granola, files each note by who was in the room rather than what it was about, pulls out my own action items, and now adds a dated line to a running history file for every topic the meeting touched. vp-design-document-review reads a strategy doc or PRD the way a VP of Design would, starting with whether it needs that level of attention at all.
+**Why it matters:** The topic step is the useful part: after a year of meetings, "what happened with X" is one file with dated, linked entries instead of a search across hundreds of transcripts. It came out of reorganising about 1,200 notes that had been filed by subject, which put the same recurring meeting in up to four folders.
+**Shareable:** yes. Capture a topic history file (a public-safe or mocked one, not real work notes) showing "Where it stands" above the dated timeline.
+**Tags:** #skills #notes #ai-agents #meetings
+status: enriched
+
 ## 2026-12-02 21:54 · skills · 3fcbb89
 **What:** The ticket-planner skill, which breaks a big idea into small tickets, now writes GitHub issues in repos that use Cloving. Each issue stands on its own and lists the issues it needs, so Cloving holds it back until those are merged. Repos still on the old markdown queue keep working as before.
 **Why it matters:** Plumbing that follows from the Cloving switch: planning a feature now lands straight in the queue the agents build from.
