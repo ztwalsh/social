@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 12:18 · assistantOS · 862ac7e
+**What:** The Slack alert settings in assistantOS's Automations page moved out of a sentence under the title and into a small bell button that opens a settings dialog; the bell gets a red dot when alerts aren't getting through.
+**Why it matters:** Minor tidy-up: the page header now holds just the title and its buttons. Nothing new to show beyond a bell icon.
+**Shareable:** no
+**Tags:** #polish #ui #assistantos
+_3 files changed, 99 insertions(+), 68 deletions(-) · branch `main`_
+status: stub
+
 ## 2026-12-03 11:36 · assistantOS · 042f6bf
 **What:** Took the pure white out of assistantOS's light mode: cards, tables and menus are now a soft off-white one step above the warm linen background, the way dark mode already worked. And every page title now comes from one shared style, so Inbox stopped being the one lighter headline.
 **Why it matters:** Pure white on a warm background looked heavy and boxy; the off-white lets the shadow do the lifting and the whole app reads calmer. The title fix is the boring kind of design work that makes an app feel finished: one rule, written once, instead of six slightly different copies.
