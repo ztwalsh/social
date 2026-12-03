@@ -22,7 +22,7 @@ Entry format lives in
 **Shareable:** no
 **Tags:** #polish #ui #assistantos
 _3 files changed, 99 insertions(+), 68 deletions(-) · branch `main`_
-status: stub
+status: enriched
 
 ## 2026-12-03 11:36 · assistantOS · 042f6bf
 **What:** Took the pure white out of assistantOS's light mode: cards, tables and menus are now a soft off-white one step above the warm linen background, the way dark mode already worked. And every page title now comes from one shared style, so Inbox stopped being the one lighter headline.
