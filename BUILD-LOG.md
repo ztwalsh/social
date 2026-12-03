@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 12:23 · assistantOS · 1a6ba55
+**What:** Always-on local server: a LaunchAgent and a self-restarting API
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_3 files changed, 92 insertions(+) · branch `main`_
+status: stub
+
 ## 2026-12-03 12:18 · assistantOS · 862ac7e
 **What:** The Slack alert settings in assistantOS's Automations page moved out of a sentence under the title and into a small bell button that opens a settings dialog; the bell gets a red dot when alerts aren't getting through.
 **Why it matters:** Minor tidy-up: the page header now holds just the title and its buttons. Nothing new to show beyond a bell icon.
