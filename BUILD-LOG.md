@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 09:30 · assistantOS · 245027c
+**What:** Replace the markdown ticket queue with Cloving
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_70 files changed, 6498 insertions(+), 1636 deletions(-) · branch `main`_
+status: stub
+
 ## 2026-12-03 09:15 · assistantOS · 3fabdc1
 **What:** assistantOS got an Inbox: one list of everything across my repos that's waiting on me (agent builds that need approval, open pull requests, GitHub review requests and mentions), and I can act on each one in place: approve or send back the agent's work, comment, merge, or mark it done.
 **Why it matters:** With agents opening PRs across a dozen repos, the bottleneck is me noticing what's waiting. Now it's one place with a count in the sidebar, and merging is safe by default: it only merges the exact commit I looked at, so a late push can't slip in.
