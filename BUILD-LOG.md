@@ -16,8 +16,15 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-02 21:49 · ztwalsh.com · a79d302, a5d5206
-**What:** Gave Cloving's automatic code review the site's own rulebook. Every review now follows a reviewer written from the repo's design doc and decision log: ink and paper only, two Krause styles, nothing moves without a reduced-motion fallback, no licensed font files in git. A test commit that added a yellow, bold-Krause, endlessly spinning banner was sent back with each broken rule quoted; a clean commit was accepted.
+## 2026-12-02 21:54 · skills · 3fcbb89
+**What:** The ticket-planner skill, which breaks a big idea into small tickets, now writes GitHub issues in repos that use Cloving. Each issue stands on its own and lists the issues it needs, so Cloving holds it back until those are merged. Repos still on the old markdown queue keep working as before.
+**Why it matters:** Plumbing that follows from the Cloving switch: planning a feature now lands straight in the queue the agents build from.
+**Shareable:** no
+**Tags:** #ai-agents #cloving #planning
+status: enriched
+
+## 2026-12-02 21:49 · ztwalsh.com · a79d302, a5d5206, 7ed7944, ed5cd55
+**What:** Gave Cloving's automatic code review the site's own rulebook. Every review now follows a reviewer written from the repo's design doc and decision log: ink and paper only, two Krause styles, nothing moves without a reduced-motion fallback, no licensed font files in git. A test commit that added a yellow, bold-Krause, endlessly spinning banner was sent back with each broken rule quoted; a clean commit was accepted. Then a second reviewer for design and taste, built from the useful parts of a borrowed skills collection (leaving out the ones that push their own look): it judges visible changes against the same rules, from screenshots at desktop and phone width in both colour schemes when it can. It caught a white glow on the menu that had been ruled out a week earlier, and "Elevate your mind with a seamless, game-changing walking app!" as filler copy.
 **Why it matters:** An AI reviewer that only checks "did it do the ticket" will happily approve work that's off-brand. This one can only fail work against rules a human actually wrote down, so it enforces taste you've already decided on without inventing its own.
 **Shareable:** yes. Capture the review's "Review verdict: change" report quoting DESIGN.md next to the sloppy diff.
 **Tags:** #ai-agents #code-review #cloving #design-systems
