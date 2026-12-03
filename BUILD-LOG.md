@@ -16,7 +16,7 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-02 22:39 · assistantOS · 04ce338, 3e2ed0f, 4035b72
+## 2026-12-02 22:39 · assistantOS · 4035b72, 3e2ed0f, 04ce338
 **What:** Three things landed in assistantOS, my personal dashboard. The warm, monochrome "Linen" look is now the default, with a new icon set, and the unused Kanban board is gone. The logo changed to a disc cut level into three bands, with a colour version that reads as a sun (yellow, orange, brick). And the repo now has a `brain/` folder: what the product is, its design principles, and every design decision with the reason I gave, or "No reason given." when I gave none.
 **Why it matters:** The brain folder is the part worth noticing. Agents working on the app now read the same record of past decisions before they touch anything, so a choice like "never use the inline logo lockup" survives past the chat it was made in. Writing it up also showed how many of my decisions had no recorded reason at all.
 **Shareable:** yes. Capture the sun logo beside the one-colour mark, and the logo decision entries in `brain/decisions/brand.md` showing the "No reason given." lines.
