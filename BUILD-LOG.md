@@ -16,6 +16,38 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-04 16:41 · assistantOS · b0c5e5a
+**What:** Worked out what "the notes vault as working memory" should look like in assistantOS, over three rounds of a design brainstorm: eight grey wireframes (meeting prep, a promise ledger, a question box, notes in the margin and more), then seven ways to hold people and topics together, then three full designs in the app's own look. The pick: a Memory section with People and Topics, where a topic page leads with where it stands and who's waiting on whom, and a person's page lists your topics with them, whose move first, opening a topic in a side sheet.
+**Why it matters:** Seventy people profiles were sitting mostly empty because filling them in is a chore. The bet is that what you actually want from notes isn't a profile, it's "what's going on between us, and whose move is it?" Every round was checked by a fresh AI reviewer against screenshots, and it failed more than it passed, which kept placeholder grey bars from passing as design. Next, the agent that builds the app (Cloving) builds it from five GitHub issues.
+**Shareable:** yes: the three passes side by side in the playground, and the final topic page and person-with-sheet designs
+**Tags:** #design #brainstorm #ai #new-feature #process
+_82 files changed, 2839 insertions(+), 1 deletion(-) · branch `main`_
+status: enriched
+
+## 2026-12-04 11:44 · design-context · abda0ed, 28473e3, 4013682
+**What:** Reorganised the design-context repo's context/ folder into product, quality and operations, and put on- and off-Zapier design information inside each problem space. Also dropped the rule that every change needs a merge request.
+**Why it matters:** Housekeeping on the design-guidance experiment: context grouped by the problem it serves is easier for both people and AI builders to find. Internal Zapier work, not one to post about. _(reconstructed from commit metadata)_
+**Shareable:** no
+**Tags:** #process #docs #ai
+_41 files changed · branches `context-problem-spaces`, `main`_
+status: enriched
+
+## 2026-12-04 10:16 · design-context · 28d0add
+**What:** Second half of the design-guidance experiment. AI builders made new Zapier pages from two briefs, half with only the written rules and half with the rules plus example pages of good design. An AI judge scored them blind, and Zachary ranked all eight pages himself without knowing which was which. The viewer now shows each brief's builds side by side, plus a blind-ranking tab.
+**Why it matters:** Pages built with the examples scored higher on both briefs (9 vs 7, 8.5 vs 8). Zachary's blind ranking put both example-guided pages above both rules-only pages on both briefs, which is about a 1-in-36 chance at random. That's the first human check that the AI judge's bar points the same way a designer's does. The examples fixed things the written rules never describe visually, like the app shell, tabs and which accent color does which job. Internal Zapier work, so not one to post about.
+**Shareable:** no
+**Tags:** #ai #design #zapier #experiment #evals
+_951 files changed, 15461 insertions(+), 10 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-03 22:37 · assistantOS · bb57b3f, 172903a, 5576bac
+**What:** assistantOS got a real test suite in one evening, with all three tickets built by Cloving. First the 1,500-line server file was split into small route modules that can start without touching the real notes vault. Then every API area got tests that run against an invented vault with recorded fake Zapier, GitHub and Cloving responses. Then browser smoke tests open each of the five modes. One `npm run check` runs lint, build and both test layers.
+**Why it matters:** Until now, the only test was "open the app and click around." The smoke tests caught two real bugs on day one: opening an Inbox item returned an error, and opening Automations crashed the server. It's also a decent story about agents: three dependent tickets, each merged before the next started, with no hand-holding.
+**Shareable:** yes, as an agent-workflow story: the Cloving board showing the three chained tickets, plus a terminal run of `npm run check` going green.
+**Tags:** #testing #agents #cloving #assistantos #refactor
+_54 files changed, 2921 insertions(+), 1506 deletions(-) · branch `main` (via cloving/task-* branches)_
+status: enriched
+
 ## 2026-12-03 21:47 · assistantOS · 21d5c06
 **What:** Cloving, the agent that builds assistantOS from GitHub issues, now checks its queue every 30 seconds instead of every 2 minutes.
 **Why it matters:** A config tweak: queued work and tickets whose dependency just merged start within half a minute. Not worth a post on its own.
