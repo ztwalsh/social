@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 21:47 · assistantOS · 21d5c06
+**What:** Cloving, the agent that builds assistantOS from GitHub issues, now checks its queue every 30 seconds instead of every 2 minutes.
+**Why it matters:** A config tweak: queued work and tickets whose dependency just merged start within half a minute. Not worth a post on its own.
+**Shareable:** no
+**Tags:** #cloving #agents #config
+_1 file changed · branch `main`_
+status: enriched
+
 ## 2026-12-03 21:43 · assistantOS · 30faf60
 **What:** The cards on assistantOS's Cloving board now say why they're stuck in the queue: "Waiting for #25 to merge", or "Paused while the Mac is busy", instead of "Waiting for a free lane" for everything. And every time someone approves an agent's merge, the app writes down where the click came from.
 **Why it matters:** Three cards all said "waiting for a free lane" when the truth was two were waiting on each other and the whole queue was paused because my laptop was overloaded (by the company security agent, not the builds). Then a merge went through that I didn't remember approving, and nothing could say where it came from. When an agent ships code on your behalf, "why is it waiting" and "who said yes" have to be on the record.
