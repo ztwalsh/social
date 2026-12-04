@@ -16,6 +16,38 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-03 21:43 · assistantOS · 30faf60
+**What:** The cards on assistantOS's Cloving board now say why they're stuck in the queue: "Waiting for #25 to merge", or "Paused while the Mac is busy", instead of "Waiting for a free lane" for everything. And every time someone approves an agent's merge, the app writes down where the click came from.
+**Why it matters:** Three cards all said "waiting for a free lane" when the truth was two were waiting on each other and the whole queue was paused because my laptop was overloaded (by the company security agent, not the builds). Then a merge went through that I didn't remember approving, and nothing could say where it came from. When an agent ships code on your behalf, "why is it waiting" and "who said yes" have to be on the record.
+**Shareable:** yes: the board with the new wait reasons, before and after
+**Tags:** #ux #agents #cloving #trust #polish
+_6 files changed, 96 insertions(+), 12 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-03 21:25 · assistantOS · c54ebe8
+**What:** Redesigned an assistantOS Inbox item to read like a document: a centred column in the same type as my notes, with one raised composer at the bottom (note, buttons, ⌘Enter) in place of a full-width text box and a row of big buttons.
+**Why it matters:** The Inbox is where I approve or send back agent work, so it's reading first and acting second. Laying it out like a doc made the agent's summary the main thing on the page and the actions one tidy place to finish. Also fixed markdown italicising the middle of snake_case words.
+**Shareable:** yes: an Inbox item before and after
+**Tags:** #ui #polish #inbox #agents
+_6 files changed, 255 insertions(+), 100 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-03 13:30 · assistantOS · 2c3b780, d45a31b · PR #29
+**What:** Built by Cloving, the agent that works my GitHub issues: assistantOS's notes vault and data folders can now be pointed somewhere else with two environment variables, instead of being hard-wired to my real folders.
+**Why it matters:** Plumbing, but it's step two of a test safety net: the API tests coming next need a fake vault to run against, so they never touch real notes. The agent's first attempt got stale when the previous ticket merged, so it rebased itself, reran the tests and asked again.
+**Shareable:** no
+**Tags:** #testing #agents #cloving #infra
+_10 files changed · branch `cloving/task-34a44819c3a6` · merged as PR #29_
+status: enriched
+
+## 2026-12-03 13:05 · assistantOS · c3d4809 · PR #28
+**What:** Built by Cloving: assistantOS got Vitest and its first real unit tests, covering the core logic (zap health rules, the board's wording, parsing the social log and similar).
+**Why it matters:** Until now the only gate on the agent's merges was "does it compile". This is step one of five toward every merge having to pass real behaviour tests, so the agent can't quietly break things I'd only find later.
+**Shareable:** maybe: part of a "my agent is writing its own safety net" thread once all five land
+**Tags:** #testing #agents #cloving
+_11 files changed · branch `cloving/task-1738c4833feb` · merged as PR #28_
+status: enriched
+
 ## 2026-12-03 12:46 · assistantOS · b95cc8b
 **What:** Queued the next big assistantOS project for the agent that builds it (Cloving): a testing safety net in five GitHub issues (unit tests, a split-up server, API tests against a fake notes vault, browser smoke tests, and one check that gates every merge). Making the notes vault a working memory (people, topics, commitments, meeting prep) comes after.
 **Why it matters:** The agent was merging code that only had to compile; nothing checked the app still worked. Before handing it bigger projects, it needs a way to catch its own mistakes. Worth a post when the first issues land: "I made my coding agent build its own guardrails first".
