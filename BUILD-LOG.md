@@ -16,6 +16,70 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-05 16:45 · task-f90386451f7e · adc34d9
+**What:** Merge main into the vision-ticket branch
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_19 files changed, 1266 insertions(+), 24 deletions(-) · branch `cloving/task-f90386451f7e`_
+status: stub
+
+## 2026-12-05 16:45 · movethink-website · d397b11
+**What:** Admin: link from App opens and screens to the Google Analytics report
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_2 files changed, 17 insertions(+), 1 deletion(-) · branch `main`_
+status: stub
+
+## 2026-12-05 16:42 · task-74efd35d4655 · c68fe81
+**What:** Add the option picker reviewer agent (#58)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_2 files changed, 146 insertions(+), 1 deletion(-) · branch `cloving/task-74efd35d4655`_
+status: stub
+
+## 2026-12-05 16:40 · task-74efd35d4655 · 2311d59
+**What:** Review vision tickets with the option picker (#58)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_3 files changed, 80 insertions(+) · branch `cloving/task-74efd35d4655`_
+status: stub
+
+## 2026-12-05 16:31 · task-f90386451f7e · 3985c2c
+**What:** Cloving flow: brainstorm round for vision tickets (#57)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_11 files changed, 423 insertions(+), 6 deletions(-) · branch `cloving/task-f90386451f7e`_
+status: stub
+
+## 2026-12-05 16:30 · task-3f8a82229931 · 7502304
+**What:** Merge main into the demo-video branch
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_18 files changed, 838 insertions(+), 10 deletions(-) · branch `cloving/task-3f8a82229931`_
+status: stub
+
+## 2026-12-05 16:07 · task-c985e3d51537 · de864c1
+**What:** Admin: App opens and screens from Google Analytics
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_17 files changed, 741 insertions(+), 15 deletions(-) · branch `cloving/task-c985e3d51537`_
+status: stub
+
+## 2026-12-05 15:51 · task-27a8340180c4 · a16269e
+**What:** Cloving tickets: vision ticket first for new ideas (#56)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_4 files changed, 141 insertions(+) · branch `cloving/task-27a8340180c4`_
+status: stub
+
 ## 2026-12-05 15:42 · assistantOS · 4e238f0
 **What:** Raised the daily spend cap on Cloving, my issue-to-merge coding agent setup, to $200 and logged the decision.
 **Why it matters:** It is a settings change: the cap is the guardrail that keeps unattended agent runs from costing more than I chose, and this just moves the ceiling.
