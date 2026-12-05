@@ -16,6 +16,46 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-05 13:24 · movethink-website · 510cd6b
+**What:** Set up Cloving on the movethink website repo, copied from my assistantOS setup: I write a GitHub issue, label it ready, and an agent builds it on a branch, a second agent reviews it, and it merges once the build passes. The first job queued through it is a private usage dashboard for the movethink app, split into seven issues.
+**Why it matters:** A merge on this repo goes straight to the live site, so the review rules decide what ships without me: tooling and the glow lab merge on their own, while anything a visitor sees, anything touching data, and the dashboard's sign-in wait for my approval. The dashboard itself shows counts and trends only, never what anyone wrote.
+**Shareable:** yes — the Cloving watch page with the seven dashboard issues queued, and later the finished dashboard on sample data.
+**Tags:** #ai-agents #workflow #automation #new-feature
+_53 files changed, 6698 insertions(+), 1 deletion(-) · branch `main`_
+status: enriched
+
+## 2026-12-05 13:24 · assistantOS · 962ff28, 20fd96f
+**What:** Cloving, the agent that builds my assistantOS issues, can now record a short demo video when a change alters a screen, and a demo note that fails no longer ends the whole run.
+**Why it matters:** Reviewing an agent's work from a diff alone is slow. A clip of the change lets me judge it in seconds, and a flaky recording should never cost a finished build. _(reconstructed from commit metadata)_
+**Shareable:** yes — one of the recorded demo clips next to its pull request.
+**Tags:** #ai-agents #workflow #automation
+_2 files changed, 71 insertions(+), 12 deletions(-) · branch `cloving/task-3f8a82229931`_
+status: enriched
+
+## 2026-12-05 10:36 · assistantOS · ddbd02e
+**What:** assistantOS's Memory pages for topics and people are richer, and written from my point of view as the owner.
+**Why it matters:** A page about a person or a project is only useful if it reflects what I need from it, not a neutral summary. Built by Cloving. _(reconstructed from commit metadata)_
+**Shareable:** yes — a topic page and a person page (with invented content).
+**Tags:** #new-feature #ai-agents #memory
+_13 files changed, 485 insertions(+), 23 deletions(-) · branch `cloving/task-fdafef23c27c`_
+status: enriched
+
+## 2026-12-05 10:25 · assistantOS · 9f2fa85, de46acd, 18fa897
+**What:** assistantOS's Memory now pulls role, manager and time off from BambooHR for the people pages, and keeps a profile's Role section out of the generated digest.
+**Why it matters:** People pages now carry the basic facts I'd otherwise look up, and the digest stays about what happened rather than repeating a job title. Built by Cloving. _(reconstructed from commit metadata)_
+**Shareable:** no
+**Tags:** #new-feature #integrations #memory
+_13 files changed, 539 insertions(+), 13 deletions(-) · branch `cloving/task-dd30886f646c`_
+status: enriched
+
+## 2026-12-05 10:05 · assistantOS · 14fb936, 1acd8df
+**What:** assistantOS's Memory shows Jira progress on topics and on my direct reports.
+**Why it matters:** Progress on a project sits beside my notes about it, so I don't have to open Jira to see where things stand. Built by Cloving. _(reconstructed from commit metadata)_
+**Shareable:** no
+**Tags:** #new-feature #integrations #memory
+_14 files changed, 659 insertions(+), 16 deletions(-) · branch `cloving/task-38e03edcc967`_
+status: enriched
+
 ## 2026-12-05 09:42 · assistantOS · 4d929a3, 92a1de8
 **What:** Memory's pages now read your Google Calendar: a person shows when you last met and when you meet next, with a quiet note when a regular 1:1 is overdue, and a topic shows the next meeting likely to touch it. It's read live through a Zapier connection you pick, and nothing is stored or sent to the AI. The same day, the person page from #37 merged after its agent resolved a merge conflict with main.
 **Why it matters:** A "who is this and what's between us" page is only useful if its dates are right, and the calendar is where they actually live. It's also the first of several sources (HR, Jira, Slack) feeding Memory through Zapier, each one opt-in by connection.
