@@ -16,6 +16,46 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-05 07:58 · assistantOS · 0f889f3
+**What:** In Memory, a long list of people no longer squashes the search box at the top of the panel. The heading, the People/Topics switch and the search field now hold their size while the list scrolls under them.
+**Why it matters:** Minor layout polish: a flex-shrink bug that only showed once the list got long. Not worth a post on its own.
+**Shareable:** no
+**Tags:** #bugfix #polish #ui
+_1 file changed, 4 insertions(+), 3 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-04 22:09 · assistantOS · 98ae164, c253f3a, 6d337e4
+**What:** In progress, not merged yet (#37): a person page for Memory. It shows who they are, your last 1:1 and the next meeting, then a list of the topics you share with them ordered by whose move it is. Tapping a topic opens it in a side sheet (a bottom sheet on phones) with where it stands, who's waiting on whom and an "Ask about it" button, without leaving the person. Two follow-up commits fixed keyboard focus in the phone sheet after Ask or Read, and made the sheet let go of Tab while a meeting is open on top of it.
+**Why it matters:** This is the other half of the Memory design: from a person you see "what's going on between us, and whose move is it?" instead of an empty profile. The focus fixes are the unglamorous part that decides whether a sheet works without a mouse.
+**Shareable:** no — the branch hasn't merged; revisit and fold into a post about Memory once it lands.
+**Tags:** #new-feature #ui #ai
+_3 commits, 1221 insertions(+), 265 deletions(-) · branch `cloving/task-e40ede9b5668` (PR not merged at time of writing)_
+status: enriched
+
+## 2026-12-04 19:29 · assistantOS · ae56fc0, e026610
+**What:** Memory now has a topic page. A topic opens with where it stands, then who's where (whoever's move it is comes first, with the page's one dark button), then a folded history of decisions. If nothing has been summarised yet it offers "Read the notes", and if the notes changed since, "Read again". Each person row also has an "Ask" button that adds a dated line under "Open threads" in their profile. A second commit tightened it after review: Ask only answers the app on this machine, writes at most one line a day per person and topic, and links are proper tap-sized targets.
+**Why it matters:** This is the page the whole Memory idea hangs on: instead of reading a pile of meeting notes, you land on a short "here's where this stands and who owes what". The review pass is worth a mention too, since an AI reviewer caught the security and tap-target gaps before it merged.
+**Shareable:** yes — the topic page on desktop with a summary and the who's-where rows, the "Ask" button turning into "Asked", and the stale "Read again" state.
+**Tags:** #new-feature #ai #ui
+_2 commits, 863 insertions(+), 56 deletions(-) · branch `cloving/task-f02978230ef6` (merged as #36)_
+status: enriched
+
+## 2026-12-04 17:42 · assistantOS · de31496, 0b46962
+**What:** When you approve a change in the app's board, it now says so while the merge runs its checks: the buttons give way to a status line with a spinner, and the card reads "Merging · running checks". A follow-up stopped it saying "merging" when the checks fail and the agent goes back for a fix round, so the card shows the real step again (#39).
+**Why it matters:** Before, approving a change did nothing visible for a minute and it was unclear if the click had registered. A status that tells the truth, including when it has to take back "merging", is the difference between trusting an automated pipeline and hovering over it.
+**Shareable:** yes — the board card going from the review pane to "Merging · running checks", and the card flipping back to a fix round when checks fail.
+**Tags:** #ux #polish #ui #dx
+_2 commits, 322 insertions(+), 71 deletions(-) · branch `cloving/task-f82394e9ea2a` (merged as #39)_
+status: enriched
+
+## 2026-12-04 16:49 · assistantOS · 432aaea, 055ee32, 8a71831, 04787b7, 92a62ea
+**What:** Built the first working version of Memory, the notes-as-working-memory section designed earlier today. An API reads people and topics out of meeting notes and 1:1s (never the review, hiring, personal or docs folders, which a test proves). A new Memory section in the left rail has a People/Topics switch, search that filters as you type, and lists with initials avatars and topic tiles; picks live in the URL so reload and back work. Then a digest feature: ask the Claude API for where a topic or person stands from their 12 most recent meetings, check the strict-JSON answer, and cache it until a note changes. Nothing is sent unless you ask. Two small commits made the phone tap targets 44px and gave the search field the raised shadow.
+**Why it matters:** This is the design landing in the app, built by the Cloving agent from GitHub issues (#33, #34, #35). It is also the first time note content goes to the Claude API, so it's opt-in per topic, capped at 12 meetings, and the private folders are walled off in code and tested.
+**Shareable:** yes — the new Memory section with People and Topics lists on desktop and phone, and a side note on the "read only what you ask, never the private folders" rule.
+**Tags:** #new-feature #ai #ui #privacy
+_5 commits, 1679 insertions(+), 18 deletions(-) · branches `cloving/task-7c242bd93653`, `task-1baf05ab0427`, `task-2bb50ba39d74`_
+status: enriched
+
 ## 2026-12-04 16:41 · assistantOS · b0c5e5a
 **What:** Worked out what "the notes vault as working memory" should look like in assistantOS, over three rounds of a design brainstorm: eight grey wireframes (meeting prep, a promise ledger, a question box, notes in the margin and more), then seven ways to hold people and topics together, then three full designs in the app's own look. The pick: a Memory section with People and Topics, where a topic page leads with where it stands and who's waiting on whom, and a person's page lists your topics with them, whose move first, opening a topic in a side sheet.
 **Why it matters:** Seventy people profiles were sitting mostly empty because filling them in is a chore. The bet is that what you actually want from notes isn't a profile, it's "what's going on between us, and whose move is it?" Every round was checked by a fresh AI reviewer against screenshots, and it failed more than it passed, which kept placeholder grey bars from passing as design. Next, the agent that builds the app (Cloving) builds it from five GitHub issues.
