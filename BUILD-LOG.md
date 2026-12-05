@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-05 09:42 · assistantOS · 4d929a3, 92a1de8
+**What:** Memory's pages now read your Google Calendar: a person shows when you last met and when you meet next, with a quiet note when a regular 1:1 is overdue, and a topic shows the next meeting likely to touch it. It's read live through a Zapier connection you pick, and nothing is stored or sent to the AI. The same day, the person page from #37 merged after its agent resolved a merge conflict with main.
+**Why it matters:** A "who is this and what's between us" page is only useful if its dates are right, and the calendar is where they actually live. It's also the first of several sources (HR, Jira, Slack) feeding Memory through Zapier, each one opt-in by connection.
+**Shareable:** yes — a person page with "Last met" and "Next" filled in, and a topic showing its next meeting (invented data only)
+**Tags:** #new-feature #zapier #ai
+_13 files changed, 560 insertions(+), 20 deletions(-) (calendar), plus a 19-file merge commit · branches `cloving/task-195e45e978a0`, `cloving/task-e40ede9b5668`_
+status: enriched
+
+## 2026-12-05 09:53 · assistantOS · d717c6d
+**What:** Logged the next direction for Memory in the repo's decision log: richer person and topic pages (current state, why it matters to me, openings, the last two conversations, what to dig into next), Slack as a source for topics, and a short "lens" note that tells the AI what I care about instead of sending my private goals.
+**Why it matters:** Planning only; the work is queued as two agent tickets. Worth a post once it ships.
+**Shareable:** no
+**Tags:** #planning #ai #privacy
+_2 files changed, 39 insertions(+) · branch `main`_
+status: enriched
+
 ## 2026-12-05 07:58 · assistantOS · 0f889f3
 **What:** In Memory, a long list of people no longer squashes the search box at the top of the panel. The heading, the People/Topics switch and the search field now hold their size while the list scrolls under them.
 **Why it matters:** Minor layout polish: a flex-shrink bug that only showed once the list got long. Not worth a post on its own.
