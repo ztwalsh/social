@@ -16,6 +16,54 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-05 15:42 · assistantOS · 4e238f0
+**What:** Raised the daily spend cap on Cloving, my issue-to-merge coding agent setup, to $200 and logged the decision.
+**Why it matters:** It is a settings change: the cap is the guardrail that keeps unattended agent runs from costing more than I chose, and this just moves the ceiling.
+**Shareable:** no
+**Tags:** #ai #infra
+_2 files changed, 13 insertions(+), 1 deletion(-) · branch `main`_
+status: enriched
+
+## 2026-12-05 14:26 · assistantOS · 22a6b76, 88f0ad1
+**What:** When Cloving's reviewers escalate a change to me for approval, the pull request, the issue and the app's review pane now carry design-qa's screenshots and a "How to preview" section (a hosted preview link, or the commands to run it locally). Not merged yet: pull request #65 (ticket #54) is still open.
+**Why it matters:** An approval request used to ask me to judge a UI change from a description. Now the screens are in front of me and I can try the change in one step before saying yes. Images go to a separate release rather than the code branch, and a failed post never blocks the approval.
+**Shareable:** yes — the approval prompt with the screenshot sheet and the preview steps.
+**Tags:** #ai #new-feature #workflow #dx
+_13 files changed, 651 insertions(+), 13 deletions(-) · branch `cloving/task-ca10f6878fde`_
+status: enriched
+
+## 2026-12-05 14:24 · assistantOS · dd5d752
+**What:** A Cloving agent branch for ticket #52, adding a "Turn on Demo video for screen changes" step to the Cloving flow. Only the merge from main was logged; the work itself is on the branch. Not merged yet: pull request #60 is still open.
+**Why it matters:** It extends the visible build flow so a change that alters what people see can come with a recorded demo for review. Judged from the ticket title and merge stat only, so the detail is thin. _(reconstructed from commit metadata)_
+**Shareable:** no
+**Tags:** #ai #workflow
+_19 files changed, 1172 insertions(+), 47 deletions(-) · branch `cloving/task-3f8a82229931`_
+status: enriched
+
+## 2026-12-05 14:07 · assistantOS · abc3cd7, 26e950a, cfba4a5
+**What:** Cloving's design reviewer now opens the app in a real browser. It starts the app on sample data, screenshots every affected screen at phone and desktop widths in light and dark, and fails loudly if the app or browser can't start. A follow-up note records that parallel agent branches fight over the same test port. Merged as #64 (ticket #53).
+**Why it matters:** The reviewer used to judge design from the code. Now it looks at what would actually ship, which is the check a human would do and the one that catches spacing and dark-mode slips.
+**Shareable:** no
+**Tags:** #ai #dx #design #workflow
+_6 files changed, 388 insertions(+), 12 deletions(-) · branch `cloving/task-863d2ea75f0c`_
+status: enriched
+
+## 2026-12-05 13:54 · assistantOS · 936f668, de9c7e5
+**What:** Topic pages in the Memory section can now pull in recent threads from my Slack channels (no DMs or sensitive channels, newest 15, cached) and show them as "In Slack" with links, and the AI digest can cite them. A follow-up made reading a digest never wait on Slack. Merged as #50. It can't read Slack yet, because the Slack connections lack search permission, so for now topics fall back to meeting notes only.
+**Why it matters:** A topic's real state often lives in chat, not in meeting notes, so this is meant to close that gap. It also shows the unglamorous part of the work: the feature is built and merged, but gated on a permission I still have to grant.
+**Shareable:** no
+**Tags:** #ai #integration #new-feature
+_13 files changed, 640 insertions(+), 33 deletions(-) · branch `cloving/task-1c30bc70e209`_
+status: enriched
+
+## 2026-12-05 13:35 · movethink-website · 3825b24, 941c1cb, 2901946, 9ef2e52, 37b1df1, bc28c32
+**What:** Cloving agents built the private usage dashboard for the movethink app as six merged pull requests (#8 to #13): database functions and sample data, a Google sign-in at a hidden /admin page, then Overview, Breakdowns, Retention and People pages. Charts have text summaries and "View as table", the retention cohort table scrolls inside itself on phones, and the people list sorts, filters and exports CSV.
+**Why it matters:** I wrote the tickets and the agents did the building. The dashboard only ever shows counts, shares and dates: never what anyone wrote, no emails, no locations. Only my account can see it, and the database functions refuse everyone else.
+**Shareable:** yes — Overview with the daily charts and the retention cohort table, both on sample data; the Cloving board with the six tickets done.
+**Tags:** #ai #new-feature #ui #workflow
+_Six tickets, about 3,800 lines added · branches `cloving/task-832c7540f266`, `-71dddbfe4977`, `-ab15bcb2175a`, `-25c1b1b7c2e3`, `-be3aafbd4e80`, `-74db28f08c3f`_
+status: enriched
+
 ## 2026-12-05 13:24 · movethink-website · 510cd6b
 **What:** Set up Cloving on the movethink website repo, copied from my assistantOS setup: I write a GitHub issue, label it ready, and an agent builds it on a branch, a second agent reviews it, and it merges once the build passes. The first job queued through it is a private usage dashboard for the movethink app, split into seven issues.
 **Why it matters:** A merge on this repo goes straight to the live site, so the review rules decide what ships without me: tooling and the glow lab merge on their own, while anything a visitor sees, anything touching data, and the dashboard's sign-in wait for my approval. The dashboard itself shows counts and trends only, never what anyone wrote.
