@@ -16,6 +16,30 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-06 13:53 · assistantOS · ce0c380, 3b31ea2
+**What:** Queued four more agent tickets for assistantOS: review cards open in the middle of the screen like Trello cards instead of a side panel, merges get confirmed with in-app buttons instead of the browser's "Are you sure?" box, Projects opens your first starred project, and the Social feed switches to the Inbox's list-and-detail layout. The decisions and the quotes behind them went into the repo's decision log.
+**Why it matters:** Planning only; the shipped versions will be worth posting.
+**Shareable:** no
+**Tags:** #planning #agents
+_2 files changed · branch `main`_
+status: enriched
+
+## 2026-12-06 13:52 · movethink-website · da462cf, e02e7cb, dacb6ed, 302bad5
+**What:** Four more reports joined the movethink admin dashboard, each built by a Cloving agent from its own issue: Patterns (when and how people log), Features (how much goals, voice, notes, mood, reflections, routes and the MCP server get used), Website (visits, pages, sources, countries) and Backend (edge functions, database API and sign-ins, read from Supabase's logs).
+**Why it matters:** With Activation and Growth, the admin now answers the questions a solo builder actually asks: who's sticking, which features earn their keep, where visitors come from, and whether the backend is healthy. All of it was built by agents from a queue of issues.
+**Shareable:** yes: a scroll through the admin's report sections, or a grid of four report screenshots (numbers blurred if wanted).
+**Tags:** #new-feature #analytics #dashboard #ai #agents
+_4 agent branches_
+status: enriched
+
+## 2026-12-06 13:37 · assistantOS · c5b135d, 139078b
+**What:** Cloving got a new reviewer: a design-system agent that reads the app's design doc, colour and theme files, shared components and existing pages, then checks each change for one-off colours, type, spacing and corners, layouts that drift from similar pages, components that copy existing ones, and colours with no dark-mode value. It joined the review list and the flow map. It was drafted from the flow map's own chat (#73).
+**Why it matters:** The usual reviewers catch bugs; this one catches design drift, the slow kind of mess that builds up when agents ship UI every day. It's also the first agent added to the pipeline by asking for it on the pipeline's own map.
+**Shareable:** yes: the flow map chat drafting the agent, then the review it writes on a real change.
+**Tags:** #ai #agents #design-systems #new-feature
+_agent branch `cloving/task-064fe6461627`_
+status: enriched
+
 ## 2026-12-06 13:15 · assistantOS · 004da50, 707daea
 **What:** The Cloving flow map is now in the app for real: in Projects, a repo's whole issue-to-merge pipeline is drawn as a map you can pan and zoom. Each station explains what it does, a chat lets you ask Claude about the process, and the steps or agents it suggests sit on the map as drafts until you send them off as GitHub issues. Toast pills, a shared segmented control and new mode-rail icons landed with it. Next up, queued as four agent tickets: tidy the layout, drag nodes around, a chat scoped to the nodes you select, and copy the map as a PNG.
 **Why it matters:** An agent pipeline is hard to reason about from config files. Drawing it, and letting you change it by talking to it from the map, turns "how does my automation work?" into something you can point at.
@@ -80,7 +104,7 @@ status: enriched
 _16 files changed, 199 insertions(+), 43 deletions(-) · branch `cloving/task-65a7098f5055`_
 status: enriched
 
-## 2026-12-05 16:51 · assistantOS · 122dc6f
+## 2026-12-05 16:51 · assistantOS · 122dc6f, 737f3bf, e88119b
 **What:** Cloving's "option picker" reviewer can now carry out every step it asks for. Agent branch for ticket #58, waiting for my approval.
 **Why it matters:** Part of the vision-ticket work logged 2026-12-05 16:42; plumbing on its own.
 **Shareable:** no
