@@ -16,7 +16,15 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-06 13:53 · assistantOS · ce0c380, 3b31ea2
+## 2026-12-06 14:06 · movethink-website · 48b1918
+**What:** The last of the movethink admin reports: an App report with Apple's power and performance metrics (launch time, hangs, battery, memory) per app version, from App Store Connect. Built by a Cloving agent, waiting to merge.
+**Why it matters:** Rounds out the admin series logged earlier today; it shows whether a release made the app slower or hungrier before reviews say so.
+**Shareable:** no (fold into the admin reports post, 2026-12-06 13:52)
+**Tags:** #new-feature #dashboard #performance #ai
+_agent branch `cloving/task-7a52c28d553f`_
+status: enriched
+
+## 2026-12-06 13:53 · assistantOS · ce0c380, 3b31ea2, beb92c4
 **What:** Queued four more agent tickets for assistantOS: review cards open in the middle of the screen like Trello cards instead of a side panel, merges get confirmed with in-app buttons instead of the browser's "Are you sure?" box, Projects opens your first starred project, and the Social feed switches to the Inbox's list-and-detail layout. The decisions and the quotes behind them went into the repo's decision log.
 **Why it matters:** Planning only; the shipped versions will be worth posting.
 **Shareable:** no
@@ -32,7 +40,7 @@ status: enriched
 _4 agent branches_
 status: enriched
 
-## 2026-12-06 13:37 · assistantOS · c5b135d, 139078b
+## 2026-12-06 13:37 · assistantOS · c5b135d, 139078b, 8bb4daa, 42ef1bf, b9cc338
 **What:** Cloving got a new reviewer: a design-system agent that reads the app's design doc, colour and theme files, shared components and existing pages, then checks each change for one-off colours, type, spacing and corners, layouts that drift from similar pages, components that copy existing ones, and colours with no dark-mode value. It joined the review list and the flow map. It was drafted from the flow map's own chat (#73).
 **Why it matters:** The usual reviewers catch bugs; this one catches design drift, the slow kind of mess that builds up when agents ship UI every day. It's also the first agent added to the pipeline by asking for it on the pipeline's own map.
 **Shareable:** yes: the flow map chat drafting the agent, then the review it writes on a real change.
@@ -104,7 +112,7 @@ status: enriched
 _16 files changed, 199 insertions(+), 43 deletions(-) · branch `cloving/task-65a7098f5055`_
 status: enriched
 
-## 2026-12-05 16:51 · assistantOS · 122dc6f, 737f3bf, e88119b
+## 2026-12-05 16:51 · assistantOS · 122dc6f, 737f3bf, e88119b, 829194a
 **What:** Cloving's "option picker" reviewer can now carry out every step it asks for. Agent branch for ticket #58, waiting for my approval.
 **Why it matters:** Part of the vision-ticket work logged 2026-12-05 16:42; plumbing on its own.
 **Shareable:** no
