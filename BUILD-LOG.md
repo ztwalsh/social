@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-06 13:15 · assistantOS · 004da50, 707daea
+**What:** The Cloving flow map is now in the app for real: in Projects, a repo's whole issue-to-merge pipeline is drawn as a map you can pan and zoom. Each station explains what it does, a chat lets you ask Claude about the process, and the steps or agents it suggests sit on the map as drafts until you send them off as GitHub issues. Toast pills, a shared segmented control and new mode-rail icons landed with it. Next up, queued as four agent tickets: tidy the layout, drag nodes around, a chat scoped to the nodes you select, and copy the map as a PNG.
+**Why it matters:** An agent pipeline is hard to reason about from config files. Drawing it, and letting you change it by talking to it from the map, turns "how does my automation work?" into something you can point at.
+**Shareable:** yes, once the layout cleanup (#74) lands: the map with a couple of drafts, plus the chat drafting a new step.
+**Tags:** #new-feature #ai #agents #visualization
+_61 files changed · branch `main`_
+status: enriched
+
+## 2026-12-06 13:08 · movethink-website · fa98d2e
+**What:** The movethink admin dashboard gained a Growth report: each week, how many people were new, returning, came back after a break, or lapsed. A Cloving agent built it from an issue, waiting for review.
+**Why it matters:** Total users only ever goes up. Splitting each week into new, returning, back and lapsed shows whether the app is keeping people or just replacing them.
+**Shareable:** yes: the weekly growth-accounting chart (numbers blurred if wanted).
+**Tags:** #new-feature #analytics #dashboard #ai
+_15 files changed, 745 insertions(+), 10 deletions(-) · branch `cloving/task-6918ff4f1e55`_
+status: enriched
+
 ## 2026-12-06 13:03 · assistantOS · 44d56a9, 429eea5
 **What:** Found out why my agent pipeline was sending me API bills. My dashboard app loads an Anthropic API key for one small feature, and when it started Cloving (the service that builds my GitHub issues with Claude Code) it passed that key along. Claude Code uses an API key ahead of your subscription login when it sees one, so every build turn was billed to the API, about $55 for one day across two projects. The app now strips the key before it starts Cloving, and the turns run on my Claude subscription.
 **Why it matters:** It's an easy trap: an environment variable meant for one feature quietly decides how a whole other tool gets billed. If you run Claude Code from a script or a service, check what's in its environment, because `ANTHROPIC_API_KEY` wins over your login. A test had been passing only because the real key happened to be there, which is the same mistake in miniature.
@@ -32,7 +48,7 @@ status: enriched
 _6 files changed, 121 insertions(+), 5 deletions(-) · branch `cloving/task-6411952bec16`_
 status: enriched
 
-## 2026-12-05 18:04 · assistantOS · 37092bd, 5c9eb1e, c280f60
+## 2026-12-05 18:04 · assistantOS · 37092bd, 5c9eb1e, c280f60, 7131ad1
 **What:** When Cloving's brainstorm ("vision") tickets ask me something, every question now carries a link to the brainstorm itself, and the finalists are compared side by side before I'm asked to choose. Agent branch for ticket #62, waiting for my approval.
 **Why it matters:** An agent asking "which option?" without showing the options is a dead end; now the answer is one click away from the question.
 **Shareable:** no (part of the vision-ticket story logged 2026-12-05 16:42)
