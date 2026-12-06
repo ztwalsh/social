@@ -16,6 +16,62 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-06 13:03 · assistantOS · 44d56a9, 429eea5
+**What:** Found out why my agent pipeline was sending me API bills. My dashboard app loads an Anthropic API key for one small feature, and when it started Cloving (the service that builds my GitHub issues with Claude Code) it passed that key along. Claude Code uses an API key ahead of your subscription login when it sees one, so every build turn was billed to the API, about $55 for one day across two projects. The app now strips the key before it starts Cloving, and the turns run on my Claude subscription.
+**Why it matters:** It's an easy trap: an environment variable meant for one feature quietly decides how a whole other tool gets billed. If you run Claude Code from a script or a service, check what's in its environment, because `ANTHROPIC_API_KEY` wins over your login. A test had been passing only because the real key happened to be there, which is the same mistake in miniature.
+**Shareable:** yes: a short "check your env" tip post. A screenshot of `claude auth status` showing `authMethod: claude.ai` (with the email hidden) is enough.
+**Tags:** #bugfix #ai #claude-code #cost #dev-tools
+_4 files changed · branch `main`_
+status: enriched
+
+## 2026-12-05 18:11 · assistantOS · 4506b21
+**What:** People pages in Memory now show just the person's role from their notes, not the whole raw "Role" section with its extra fields and markdown.
+**Why it matters:** Small cleanup; the people list read like pasted notes. Built by a Cloving agent from an issue.
+**Shareable:** no
+**Tags:** #polish #bugfix
+_6 files changed, 121 insertions(+), 5 deletions(-) · branch `cloving/task-6411952bec16`_
+status: enriched
+
+## 2026-12-05 18:04 · assistantOS · 37092bd, 5c9eb1e
+**What:** When Cloving's brainstorm ("vision") tickets ask me something, every question now carries a link to the brainstorm itself, and the finalists are compared side by side before I'm asked to choose. Agent branch for ticket #62, waiting for my approval.
+**Why it matters:** An agent asking "which option?" without showing the options is a dead end; now the answer is one click away from the question.
+**Shareable:** no (part of the vision-ticket story logged 2026-12-05 16:42)
+**Tags:** #ai #agents #workflow
+_16 files changed · branch `cloving/task-ab9714721fc3`_
+status: enriched
+
+## 2026-12-05 17:25 · assistantOS · bf685c5, c4af699
+**What:** On a person's page in Memory, a long "next step" no longer squeezes the topic row it sits in. The second commit only caught the branch up with main.
+**Why it matters:** Layout fix, minor.
+**Shareable:** no
+**Tags:** #polish #ui #bugfix
+_4 files changed, 75 insertions(+), 8 deletions(-) · branch `cloving/task-1d93cd96e011`_
+status: enriched
+
+## 2026-12-05 17:05 · movethink-website · f835805
+**What:** The private movethink admin dashboard gained an Activation report: for people who signed up in a given span, how many got through each step from sign-up to onboarding, a first goal, their first, second and fifth activity, and coming back a week later. It also shows how many days it took to log a first activity, and the same funnel per sign-up week. Small groups are marked so I don't over-read them. A Cloving agent built it from an issue.
+**Why it matters:** Sign-ups are a vanity number; this shows where new people actually drop off before the app becomes a habit.
+**Shareable:** yes: the funnel bars and the per-week table (numbers blurred if wanted).
+**Tags:** #new-feature #analytics #dashboard #ai
+_14 files changed, 782 insertions(+), 9 deletions(-) · branch `cloving/task-94475b279fe0`_
+status: enriched
+
+## 2026-12-05 16:55 · movethink-website · 9b0112b
+**What:** The admin dashboard's navigation is now grouped into sections, and every report that isn't connected yet shows the same "not set up" state instead of each one improvising. Built by a Cloving agent.
+**Why it matters:** Groundwork as the dashboard grows; mostly plumbing.
+**Shareable:** no
+**Tags:** #polish #ui #dashboard
+_16 files changed, 199 insertions(+), 43 deletions(-) · branch `cloving/task-65a7098f5055`_
+status: enriched
+
+## 2026-12-05 16:51 · assistantOS · 122dc6f
+**What:** Cloving's "option picker" reviewer can now carry out every step it asks for. Agent branch for ticket #58, waiting for my approval.
+**Why it matters:** Part of the vision-ticket work logged 2026-12-05 16:42; plumbing on its own.
+**Shareable:** no
+**Tags:** #ai #agents
+_3 files changed, 31 insertions(+), 8 deletions(-) · branch `cloving/task-74efd35d4655`_
+status: enriched
+
 ## 2026-12-05 16:45 · movethink-website · de864c1, d397b11
 **What:** The private movethink admin dashboard got a fifth section, "App opens and screens", fed by Google Analytics: app opens per day, opens per active device, and which screens get viewed most. A small function on the host checks I'm the signed-in owner before it asks Google anything, and the section has a quiet link out to the full Analytics report. A Cloving agent built it from an issue; I wired up the Google key by hand.
 **Why it matters:** The database can only tell me who saved something. Analytics is the only place that knows about people who open the app and leave without logging anything, so this fills the gap between "installed" and "used". The Google key never reaches the browser, and the page returns counts only.
