@@ -32,7 +32,7 @@ status: enriched
 _6 files changed, 121 insertions(+), 5 deletions(-) · branch `cloving/task-6411952bec16`_
 status: enriched
 
-## 2026-12-05 18:04 · assistantOS · 37092bd, 5c9eb1e
+## 2026-12-05 18:04 · assistantOS · 37092bd, 5c9eb1e, c280f60
 **What:** When Cloving's brainstorm ("vision") tickets ask me something, every question now carries a link to the brainstorm itself, and the finalists are compared side by side before I'm asked to choose. Agent branch for ticket #62, waiting for my approval.
 **Why it matters:** An agent asking "which option?" without showing the options is a dead end; now the answer is one click away from the question.
 **Shareable:** no (part of the vision-ticket story logged 2026-12-05 16:42)
