@@ -16,6 +16,70 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-06 22:13 · assistantOS · 928abeb
+**What:** Planned a new front door for Projects: instead of opening one project, it will open on an overview of every repo that runs Cloving, with PRs merged, pushes, agent runs, spend and what's waiting on me side by side. Queued as four tickets: a brainstorm round first, then the data, the page and a cross-repo activity feed.
+**Why it matters:** I now have three repos with agents shipping into them, and the only way to answer "how much did I ship this weekend?" was to ask Claude to run a GitHub search. The landing page should answer that at a glance.
+**Shareable:** no (post it when the overview ships)
+**Tags:** #planning #cloving #dashboard
+_1 file changed, 13 insertions(+), 2 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-06 17:12 · assistantOS · 2015136, 9c51941
+**What:** Every card on the Cloving board now leads its status line with the same coloured dot as the status in the top bar: green and breathing while an agent is working, amber when it's waiting on me, grey when queued, red when blocked.
+**Why it matters:** The board was a wall of grey text; now you can scan it for the amber dots and know where you're needed without reading a word. One shared dot means the top bar and the board always agree.
+**Shareable:** yes, board with a mix of dot colours, close-up of a breathing green dot
+**Tags:** #polish #ui #cloving
+_branch `cloving/task-38edbe65504d` · PR #93_
+status: enriched
+
+## 2026-12-06 16:49 · assistantOS · 640ed58, d5a4906, 71b2acb
+**What:** Merging a PR no longer pops the browser's grey "Are you sure?" box. The Merge button turns into Confirm merge and Cancel right where you clicked, sized as proper tap targets on a phone.
+**Why it matters:** Browser confirm dialogs look like a 2004 error and block the whole page. Confirming in place keeps you in the app's own look and makes the decision feel deliberate, not like a warning.
+**Shareable:** yes, before/after of the merge confirmation
+**Tags:** #polish #ui #ux
+_branch `cloving/task-046959b38e07` · PR #92_
+status: enriched
+
+## 2026-12-06 16:32 · assistantOS · c1888fd, e44be62
+**What:** The Social tab now works like the Inbox: a list of posts on the left, the selected one open in a detail pane on the right, instead of a grid of tiles.
+**Why it matters:** Two parts of the same app that both show "a stream of things to read" now behave the same way, so there's nothing new to learn when you switch between them.
+**Shareable:** yes, Social list and detail side by side with the Inbox
+**Tags:** #ui #consistency
+_branch `cloving/task-8849774d5abf` · PR #91_
+status: enriched
+
+## 2026-12-06 16:21 · assistantOS · 5df4dcd
+**What:** Opening a card on the Cloving board now shows it as a big centred card over the dimmed board, like Trello, with the agent's report on the left and the PR link and approve buttons on the right. It replaces a narrow side panel.
+**Why it matters:** The side panel squeezed the agent's report and the approval hints into a thin column. The centred card gives the review room to breathe, which matters because this is where I decide whether an agent's work merges.
+**Shareable:** yes, board then the card open over it
+**Tags:** #ui #cloving #review
+_branch `cloving/task-1ec0fe24cd61` · PR #90_
+status: enriched
+
+## 2026-12-06 15:01 · assistantOS · 8000857
+**What:** Projects now opens on your first starred project on reload, instead of whichever project was touched most recently.
+**Why it matters:** Small fix for a daily annoyance. Already slated to be replaced by the cross-repo overview planned later the same day.
+**Shareable:** no
+**Tags:** #bugfix #ux
+_branch `cloving/task-fa53f080fcf3` · PR #86_
+status: enriched
+
+## 2026-12-06 14:42 · assistantOS · a0c7a5b, 420ef00, 477fa5f, 03c3daf, 0553353, fd87f73, 5c9d5fe, 7e0182c, ea4cdc3, ad86ee4
+**What:** The Cloving flow map (the diagram of how my agents build, review and merge work) shipped all four changes planned this morning: a cleaner layout with a legend, cards you can drag alone or in groups (saved per project), a chat that talks only about the cards you've selected, and a button that copies the whole map as a PNG.
+**Why it matters:** The map had become a tangle I couldn't read. Now I can arrange it how I think about it, ask "what does this step do?" about just the part I'm pointing at, and paste a picture of it anywhere. All four were built by Cloving's own agents from tickets, in about two hours.
+**Shareable:** yes, see assets/2026-12-06-assistantos-flow-map/SHOT-LIST.md (now buildable: before/after, drag, selection chat, pasted PNG)
+**Tags:** #new-feature #cloving #agents #ui
+_branches `cloving/task-730569dde918`, `task-0009a85b8f03`, `task-37ec8a4e84b1`, `task-0a40006de471` · PRs #85, #87, #88, #89_
+status: enriched
+
+## 2026-12-06 14:26 · assistantOS · b1a6e06, 71a4585, b75f96f
+**What:** A Cloving agent built a new reviewer, the "option picker", that can choose between design directions on my behalf when a brainstorm ticket comes back with several options. Waiting for my approval before it merges.
+**Why it matters:** _(reconstructed from commit metadata)_ Brainstorm tickets stall until I pick an option; a reviewer that can pick for routine calls keeps the queue moving, with me still approving the change itself.
+**Shareable:** not yet (after it merges and picks its first option)
+**Tags:** #agents #cloving
+_branch `cloving/task-5a8d1470130f` · PR #83, open_
+status: enriched
+
 ## 2026-12-06 14:06 · movethink-website · 48b1918
 **What:** The last of the movethink admin reports: an App report with Apple's power and performance metrics (launch time, hangs, battery, memory) per app version, from App Store Connect. Built by a Cloving agent, waiting to merge.
 **Why it matters:** Rounds out the admin series logged earlier today; it shows whether a release made the app slower or hungrier before reviews say so.
