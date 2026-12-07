@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-06 22:33 · movethink-website · 2df9310, 4f57bc8
+**What:** Polish on the private movethink admin dashboard, now twelve reports in four groups. Every menu item got an icon from the Central Icons set, the "Refreshed 10:23 PM · Refresh" text line became a small round refresh button on the title row, and a report that isn't connected yet now shows its own setup steps on the page (links to the right screens, copy buttons, what's already done) instead of pointing at a README. The setup-steps part is a Cloving agent branch for ticket #34, still in progress.
+**Why it matters:** The dashboard went from five reports to twelve in a day, built by agents, and it read like it: text links for controls, a wall of menu items, setup hidden in docs. These are the small human passes that make agent-built UI feel designed. The README one came straight from me getting annoyed at being told to go read a file.
+**Shareable:** yes — the grouped menu with icons next to the old plain one; the round refresh button; a "not set up" report showing its steps.
+**Tags:** #polish #ui #ai #dashboard
+_8 files changed · branches `main`, `cloving/task-d6647e60c2b7`_
+status: enriched
+
+## 2026-12-06 22:24 · assistantOS · 6afff4e, a386965
+**What:** A Cloving agent ran a brainstorm round for ticket #94: options for a Projects overview that shows every repo Cloving works in at once. It also pulled its own recommendation back out of the decisions log, since picking is my call. Agent branch, not merged. _(reconstructed from commit metadata)_
+**Why it matters:** This is the "explore before building" step working as intended: the agent lays out options and stops short of recording a decision nobody made.
+**Shareable:** no
+**Tags:** #ai #workflow
+_branch `cloving/task-8e5ea299d45e`_
+status: enriched
+
 ## 2026-12-06 22:13 · assistantOS · 928abeb
 **What:** Planned a new front door for Projects: instead of opening one project, it will open on an overview of every repo that runs Cloving, with PRs merged, pushes, agent runs, spend and what's waiting on me side by side. Queued as four tickets: a brainstorm round first, then the data, the page and a cross-repo activity feed.
 **Why it matters:** I now have three repos with agents shipping into them, and the only way to answer "how much did I ship this weekend?" was to ask Claude to run a GitHub search. The landing page should answer that at a glance.
