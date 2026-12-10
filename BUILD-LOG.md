@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-10 16:11 · assistantOS · d46fdef
+**What:** Queued a change to the new Projects overview: drop the "Needs you" list at the top and put a bar chart of PRs merged per day there instead, each bar split by repo. The numbers table below stays.
+**Why it matters:** Planning only. The Inbox already tells me what's waiting on me; the overview should answer "how much is shipping, and where" at a glance, and a chart does that faster than a table.
+**Shareable:** no (post the overview with the chart once #105 ships)
+**Tags:** #planning #dashboard #cloving
+_1 file changed, 13 insertions(+) · branch `main`_
+status: enriched
+
 ## 2026-12-10 16:07 · assistantOS · 7041401
 **What:** Queued a ticket so the Cloving board gets drag and drop: pull a card from Backlog into Queued to hand it to the agents, or drag it back to hold it.
 **Why it matters:** Planning only. Queuing work is the main thing I do on that board, and dragging a card into a column is the gesture everyone already knows from Trello.
