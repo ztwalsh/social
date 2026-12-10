@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-10 16:07 · assistantOS · 7041401
+**What:** Queued a ticket so the Cloving board gets drag and drop: pull a card from Backlog into Queued to hand it to the agents, or drag it back to hold it.
+**Why it matters:** Planning only. Queuing work is the main thing I do on that board, and dragging a card into a column is the gesture everyone already knows from Trello.
+**Shareable:** no (post it when #104 ships, with a short drag clip)
+**Tags:** #planning #cloving #ux
+_1 file changed, 12 insertions(+) · branch `main`_
+status: enriched
+
 ## 2026-12-10 15:59 · movethink-app · ecc4479
 **What:** Wrote down how an admin-only "preview first run" for the movethink app should behave: the owner can walk through onboarding and the empty app as a new person, log test entries, and none of it is ever saved to their account. Then split the build into four GitHub issues for Cloving.
 **Why it matters:** Once you have finished an app's onboarding you never see it again, so the first-run experience quietly becomes a blind spot. This is planning and notes only; the feature itself is still to be built.
