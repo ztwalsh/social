@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-10 15:59 · movethink-app · ecc4479
+**What:** Wrote down how an admin-only "preview first run" for the movethink app should behave: the owner can walk through onboarding and the empty app as a new person, log test entries, and none of it is ever saved to their account. Then split the build into four GitHub issues for Cloving.
+**Why it matters:** Once you have finished an app's onboarding you never see it again, so the first-run experience quietly becomes a blind spot. This is planning and notes only; the feature itself is still to be built.
+**Shareable:** no — worth revisiting once the preview is built and can be screen-recorded.
+**Tags:** #new-feature #dx
+_2 files changed, 55 insertions(+), 2 deletions(-) · branch `main`_
+status: enriched
+
 ## 2026-12-10 14:10 · movethink-app · 469e85f, f15b361
 **What:** The movethink iOS app now builds itself the way the website does. Cloving picks up GitHub issues marked ready, writes the change, has a second Claude pass review it, and merges once the app compiles and its unit tests pass. The home-made queue it replaces (a folder of markdown tickets and a shell script) is gone.
 **Why it matters:** The old queue was a script I wrote in the summer and had stopped trusting after it ran up a bill on retries. The new setup has a daily spending cap and a written list of changes that must wait for me, such as anything touching sign-in secrets, the database, or data people have already logged. The catch for an iOS app is the check: a cold compile plus tests took 18 minutes.
