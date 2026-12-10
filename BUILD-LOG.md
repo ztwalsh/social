@@ -16,6 +16,54 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-10 14:10 · movethink-app · 469e85f, f15b361
+**What:** The movethink iOS app now builds itself the way the website does. Cloving picks up GitHub issues marked ready, writes the change, has a second Claude pass review it, and merges once the app compiles and its unit tests pass. The home-made queue it replaces (a folder of markdown tickets and a shell script) is gone.
+**Why it matters:** The old queue was a script I wrote in the summer and had stopped trusting after it ran up a bill on retries. The new setup has a daily spending cap and a written list of changes that must wait for me, such as anything touching sign-in secrets, the database, or data people have already logged. The catch for an iOS app is the check: a cold compile plus tests took 18 minutes.
+**Shareable:** no — nothing to show until it has built a first issue.
+**Tags:** #infra #ai #dx
+_89 files changed, 7124 insertions(+), 1822 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-10 14:09 · movethink-app · bbe8663
+**What:** movethink has an Apple Watch app target. For now it is the empty starter app, with permission to read and save workouts in Apple Health and to keep running during a workout.
+**Why it matters:** Groundwork. It is the shell that tracking a workout from the wrist will be built in; there is nothing to use yet.
+**Shareable:** no
+**Tags:** #infra #new-feature
+_8 files changed, 250 insertions(+), 1 deletion(-) · branch `main`_
+status: enriched
+
+## 2026-12-08 08:29 · design-context · 88f36bd
+**What:** Fixed one line in the Zapier design-context repo's README. It used to say agents could only read the shared `context/` folder; it now says designers and their agents read it and add to it. A teammate who had just moved his design notes into the repo caught it.
+**Why it matters:** A small wording fix. It matters only because the repo now saves design conversations automatically, and the old line contradicted that. Internal Zapier work, and minor.
+**Shareable:** no
+**Tags:** #docs #zapier #design
+_4 files changed, 5 insertions(+), 4 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-07 14:14 · assistantOS · 764de8c
+**What:** assistantOS's review agent now checks the wording whenever a change adds or edits text people will read, not only when the app's behavior changes. Each copy problem it finds fails the review with the file, the text and a suggested rewrite.
+**Why it matters:** Copy slipped through before, because a text-only change never triggered a review. It's a process tweak to how the agents review their own work, so it's useful context for an agent-workflow post rather than a post on its own.
+**Shareable:** no
+**Tags:** #agents #copy #review #assistantos
+_6 files changed, 95 insertions(+), 9 deletions(-) · branch `main` (via cloving/task-ebd95c855a54)_
+status: enriched
+
+## 2026-12-06 23:40 · assistantOS · 4da6aed, 5ab1329, 7c9760f, 9467746, 3e4c8bd
+**What:** The Projects tab in assistantOS now opens on an overview of every repo the Cloving agent works in. A "Needs you" list sits at the top: a stopped service with a Start button, plus approvals and questions waiting on a review. Below it, each repo gets one row: whether its agent is running, PRs merged and open, commits to main, runs done and failed, and spend, for Today, Weekend, 7 days or 30 days. Under the table, a feed lists recent merges, pushes and agent runs. On a phone each row becomes a card. Cloving built it across four tickets in one evening.
+**Why it matters:** With agents working in several repos at once, there was no single place to see what happened overnight or what was waiting on a human. This answers "what needs me, and what got done?" in one screen. A slow or broken repo shows its own "Loading" or "Unavailable" state without breaking the rest of the page.
+**Shareable:** yes. Capture the overview on desktop with the "Needs you" list filled, the same page on a phone as cards, and the activity feed expanded.
+**Tags:** #new-feature #agents #cloving #assistantos #dashboard
+_46 files changed, 1791 insertions(+), 104 deletions(-) · branch `main` (via cloving/task-* branches)_
+status: enriched
+
+## 2026-12-06 22:39 · movethink-website · 9af3ba3, c4eba9a, 5532a6f
+**What:** Housekeeping on the agent branch that adds setup steps to the movethink admin dashboard (ticket #34). Main was merged into it twice to keep both the new round refresh button and the setup guide. The agent also noted that a failed install was a missing icon-license key on the machine, not a code problem.
+**Why it matters:** Plumbing for the dashboard polish logged below. Nothing new to show.
+**Shareable:** no
+**Tags:** #maintenance #agents #movethink
+_branch `cloving/task-d6647e60c2b7`_
+status: enriched
+
 ## 2026-12-06 22:33 · movethink-website · 2df9310, 4f57bc8
 **What:** Polish on the private movethink admin dashboard, now twelve reports in four groups. Every menu item got an icon from the Central Icons set, the "Refreshed 10:23 PM · Refresh" text line became a small round refresh button on the title row, and a report that isn't connected yet now shows its own setup steps on the page (links to the right screens, copy buttons, what's already done) instead of pointing at a README. The setup-steps part is a Cloving agent branch for ticket #34, still in progress.
 **Why it matters:** The dashboard went from five reports to twelve in a day, built by agents, and it read like it: text links for controls, a wall of menu items, setup hidden in docs. These are the small human passes that make agent-built UI feel designed. The README one came straight from me getting annoyed at being told to go read a file.
