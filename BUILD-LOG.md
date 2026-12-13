@@ -16,8 +16,8 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-13 17:28 · movethink-app · 4b2ce6a
-**What:** Two more takes on movethink's first-run flow. One walks the person through it a step at a time on the app's real voice screen. The other drops voice from goal setting entirely: tap an activity, pick miles a week, then get one optional chance to log your last workout by talking.
+## 2026-12-13 17:28 · movethink-app · 4b2ce6a, 4415643
+**What:** Two more takes on movethink's first-run flow. One walks the person through it a step at a time on the app's real voice screen. The other drops voice from goal setting entirely: tap an activity, then a distance over a week, a month or a year, then get one optional chance to log your last workout by talking.
 **Why it matters:** The earlier versions leaned hard on voice, with the goal spoken, follow-ups spoken and the entry spoken, and that felt like too much to ask of someone who opened the app thirty seconds ago. The simpler version keeps voice for the one moment it shines, telling the story of a run, and makes everything else a tap. It's also much cheaper to build, since there's no need to parse a spoken goal.
 **Shareable:** yes. Side-by-side phone screens of the voice-everything flow and the tap-then-talk flow.
 **Tags:** #onboarding #voice #design-process #brainstorm #movethink
