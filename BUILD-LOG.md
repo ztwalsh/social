@@ -16,6 +16,126 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-13 17:28 · movethink-app · 4b2ce6a
+**What:** Two more takes on movethink's first-run flow. One walks the person through it a step at a time on the app's real voice screen. The other drops voice from goal setting entirely: tap an activity, pick miles a week, then get one optional chance to log your last workout by talking.
+**Why it matters:** The earlier versions leaned hard on voice, with the goal spoken, follow-ups spoken and the entry spoken, and that felt like too much to ask of someone who opened the app thirty seconds ago. The simpler version keeps voice for the one moment it shines, telling the story of a run, and makes everything else a tap. It's also much cheaper to build, since there's no need to parse a spoken goal.
+**Shareable:** yes. Side-by-side phone screens of the voice-everything flow and the tap-then-talk flow.
+**Tags:** #onboarding #voice #design-process #brainstorm #movethink
+_25 files changed, 1336 insertions(+), 6 deletions(-) · branch `main`_
+status: enriched
+
+## 2026-12-11 10:16 · task-9a52fcd4830b · 2c5a749
+**What:** Open Cloving questions on a verdict (#113)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_7 files changed, 274 insertions(+), 60 deletions(-) · branch `cloving/task-9a52fcd4830b`_
+status: stub
+
+## 2026-12-11 10:02 · task-8664e0152841 · 2591000
+**What:** Give Cloving questions a one-sentence verdict and a suggested answer (#112)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_5 files changed, 328 insertions(+), 10 deletions(-) · branch `cloving/task-8664e0152841`_
+status: stub
+
+## 2026-12-11 09:10 · task-a8f996acf6fc · b665e8d
+**What:** Log the pinned Cloving answer bar decision (#110)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_1 file changed, 18 insertions(+) · branch `cloving/task-a8f996acf6fc`_
+status: stub
+
+## 2026-12-11 09:09 · task-a8f996acf6fc · 8bd749d
+**What:** Pin the Cloving question's answer bar like Merge and fold its log (#110)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_7 files changed, 151 insertions(+), 23 deletions(-) · branch `cloving/task-a8f996acf6fc`_
+status: stub
+
+## 2026-12-10 21:05 · movethink-app · 33ef1ef, 144d067, ed8e86a, 4ffac2b, 48eabe5, a52032b, c70192a, 7d7a8cd
+**What:** Admins can now preview movethink's whole first run from Profile: onboarding, then the empty app, with test entries allowed. It runs in a sealed session that writes nothing to the server and nothing to the real account. Cloving built it as four issues, from an "is this person an admin" check up to the full preview.
+**Why it matters:** I had a blind spot. Once you've onboarded, you never see onboarding again, so you can't tell whether it's still good. Now I can walk through it as a brand-new user, as often as I like, without wrecking my own data. It was also the first real feature built end to end by the Cloving queue in this repo, with three issues running at once.
+**Shareable:** yes. Profile's Admin row, then the onboarding running inside the preview, with a short clip.
+**Tags:** #new-feature #onboarding #admin #cloving #agents #movethink
+_4 issues (#14 to #17), merged as PRs #18 to #22_
+status: enriched
+
+## 2026-12-10 18:28 · task-232cf1ed09a5 · 7e7a821
+**What:** Show runs waiting on a question in Needs you and answer them in the app (#106)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_14 files changed, 462 insertions(+), 24 deletions(-) · branch `cloving/task-232cf1ed09a5`_
+status: stub
+
+## 2026-12-10 18:15 · task-8620effa5ed6 · 550a00e
+**What:** Keep the PRs merged placeholder as tall as the chart it stands in for (#105)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_5 files changed, 77 insertions(+), 9 deletions(-) · branch `cloving/task-8620effa5ed6`_
+status: stub
+
+## 2026-12-10 17:51 · task-8620effa5ed6 · b726789
+**What:** Keep room above the PRs merged chart for its count card; pin the bar a finger slides back to (#105)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_3 files changed, 49 insertions(+), 8 deletions(-) · branch `cloving/task-8620effa5ed6`_
+status: stub
+
+## 2026-12-10 17:43 · task-8620effa5ed6 · 48fe5ea
+**What:** Make the PRs merged chart easy to tap on a phone and close cleanly (#105)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_6 files changed, 127 insertions(+), 10 deletions(-) · branch `cloving/task-8620effa5ed6`_
+status: stub
+
+## 2026-12-10 17:36 · task-8620effa5ed6 · cb44c94
+**What:** Chart PRs merged on the Projects overview in place of Needs you (#105)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_10 files changed, 420 insertions(+), 79 deletions(-) · branch `cloving/task-8620effa5ed6`_
+status: stub
+
+## 2026-12-10 17:15 · task-b2fed40a172d · 67c95dd
+**What:** Restore the touch-adjustment lesson and drop the duplicate check lesson (#104)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_1 file changed, 1 insertion(+), 1 deletion(-) · branch `cloving/task-b2fed40a172d`_
+status: stub
+
+## 2026-12-10 17:14 · task-b2fed40a172d · b95e077
+**What:** Keep the openGardenApp comment on its function; note a check-failure lesson (#104)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_2 files changed, 5 insertions(+), 5 deletions(-) · branch `cloving/task-b2fed40a172d`_
+status: stub
+
+## 2026-12-10 17:13 · task-b2fed40a172d · 09ce647
+**What:** Keep the openGardenApp comment on its function; note a check-failure lesson (#104)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_2 files changed, 2 insertions(+), 1 deletion(-) · branch `cloving/task-b2fed40a172d`_
+status: stub
+
+## 2026-12-10 16:59 · task-b2fed40a172d · 0656a4b
+**What:** Drag Cloving board cards between Backlog and Queued (#104)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_3 files changed, 268 insertions(+), 7 deletions(-) · branch `cloving/task-b2fed40a172d`_
+status: stub
+
 ## 2026-12-10 16:11 · assistantOS · d46fdef
 **What:** Queued a change to the new Projects overview: drop the "Needs you" list at the top and put a bar chart of PRs merged per day there instead, each bar split by repo. The numbers table below stays.
 **Why it matters:** Planning only. The Inbox already tells me what's waiting on me; the overview should answer "how much is shipping, and where" at a glance, and a chart does that faster than a table.
