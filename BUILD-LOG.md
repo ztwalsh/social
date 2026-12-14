@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-13 21:33 · movethink-app · b3cc3b7
+**What:** Signing in with Google on the movethink iPhone app now goes through Google's own iOS sign-in instead of a web page run by the app's backend. The iOS "wants to use … to sign in" alert now says google.com, and Google's account picker names movethink.
+**Why it matters:** Before, both screens showed a raw backend address (a string of random letters followed by .supabase.co), which is exactly what a phishing page looks like. The first thing a new person sees when they sign up shouldn't make them wonder if they're being scammed. Not tested on a device yet, and it needs one setting turned on in the backend before it works.
+**Shareable:** yes — before/after of the iOS sign-in alert and of Google's account picker (crop or blur the account list).
+**Tags:** #polish #bugfix #integration #movethink
+_4 files changed, 93 insertions(+), 11 deletions(-) · branch `google-native-sign-in`_
+status: enriched
+
 ## 2026-12-13 17:28 · movethink-app · 4b2ce6a, 4415643
 **What:** Two more takes on movethink's first-run flow. One walks the person through it a step at a time on the app's real voice screen. The other drops voice from goal setting entirely: tap an activity, then a distance over a week, a month or a year, then get one optional chance to log your last workout by talking.
 **Why it matters:** The earlier versions leaned hard on voice, with the goal spoken, follow-ups spoken and the entry spoken, and that felt like too much to ask of someone who opened the app thirty seconds ago. The simpler version keeps voice for the one moment it shines, telling the story of a run, and makes everything else a tap. It's also much cheaper to build, since there's no need to parse a spoken goal.
@@ -24,37 +32,29 @@ Entry format lives in
 _25 files changed, 1336 insertions(+), 6 deletions(-) · branch `main`_
 status: enriched
 
-## 2026-12-11 10:16 · task-9a52fcd4830b · 2c5a749
-**What:** Open Cloving questions on a verdict (#113)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_7 files changed, 274 insertions(+), 60 deletions(-) · branch `cloving/task-9a52fcd4830b`_
-status: stub
+## 2026-12-11 10:16 · assistantOS · 2c5a749
+**What:** When a Cloving agent run stops to ask me something, the question now opens on a one-line verdict ("the review passed; a missing key stopped the merge") and a Suggested answer card, with the full report, review and log folded away underneath. The suggested answer is the one dark button.
+**Why it matters:** These questions used to open on a wall of agent log, and I had to read all of it to work out what was actually wrong. Now the answer is usually one tap, and the detail is there if I doubt the suggestion.
+**Shareable:** yes — the question pane in the Inbox, before (log wall) and after (verdict + Suggested card), on phone and desktop.
+**Tags:** #ui #design #cloving #agents
+_7 files changed, 274 insertions(+), 60 deletions(-) · branch `cloving/task-9a52fcd4830b`, merged to `main` (#113)_
+status: enriched
 
-## 2026-12-11 10:02 · task-8664e0152841 · 2591000
-**What:** Give Cloving questions a one-sentence verdict and a suggested answer (#112)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_5 files changed, 328 insertions(+), 10 deletions(-) · branch `cloving/task-8664e0152841`_
-status: stub
+## 2026-12-11 10:02 · assistantOS · 2591000
+**What:** The groundwork for the verdict above: assistantOS now reads why a Cloving run stopped and sums it up in one sentence, then suggests an answer. Stop when the same thing failed twice or the machine is at fault (missing key, network, GitHub), give it two more rounds when the reviewer asked for changes, and never suggest closing the PR.
+**Why it matters:** Mostly plumbing, but it encodes how I actually answer these questions, so the app can make the call I'd make most of the time.
+**Shareable:** no (shows up in the #113 post)
+**Tags:** #ai #cloving #agents #refactor
+_5 files changed, 328 insertions(+), 10 deletions(-) · branch `cloving/task-8664e0152841`, merged to `main` (#112)_
+status: enriched
 
-## 2026-12-11 09:10 · task-a8f996acf6fc · b665e8d
-**What:** Log the pinned Cloving answer bar decision (#110)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_1 file changed, 18 insertions(+) · branch `cloving/task-a8f996acf6fc`_
-status: stub
-
-## 2026-12-11 09:09 · task-a8f996acf6fc · 8bd749d
-**What:** Pin the Cloving question's answer bar like Merge and fold its log (#110)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_7 files changed, 151 insertions(+), 23 deletions(-) · branch `cloving/task-a8f996acf6fc`_
-status: stub
+## 2026-12-11 09:09 · assistantOS · 8bd749d, b665e8d
+**What:** The answer buttons on a Cloving question now stay pinned to the bottom of the screen, in the same raised bar as the Merge button, and the run's log is folded under a collapsed "Latest result" row instead of filling the pane. On a phone the options stack full width at a thumb-friendly height. The design call is logged in the repo's decisions.
+**Why it matters:** On a long question you had to scroll past the whole log to find the buttons. Now answering works the same way as merging, always in the same spot.
+**Shareable:** no (superseded a day later by #113; post that instead)
+**Tags:** #ui #polish #cloving
+_8 files changed, 169 insertions(+), 23 deletions(-) · branch `cloving/task-a8f996acf6fc`, merged to `main` (#110)_
+status: enriched
 
 ## 2026-12-10 21:05 · movethink-app · 33ef1ef, 144d067, ed8e86a, 4ffac2b, 48eabe5, a52032b, c70192a, 7d7a8cd
 **What:** Admins can now preview movethink's whole first run from Profile: onboarding, then the empty app, with test entries allowed. It runs in a sealed session that writes nothing to the server and nothing to the real account. Cloving built it as four issues, from an "is this person an admin" check up to the full preview.
@@ -64,77 +64,29 @@ status: stub
 _4 issues (#14 to #17), merged as PRs #18 to #22_
 status: enriched
 
-## 2026-12-10 18:28 · task-232cf1ed09a5 · 7e7a821
-**What:** Show runs waiting on a question in Needs you and answer them in the app (#106)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_14 files changed, 462 insertions(+), 24 deletions(-) · branch `cloving/task-232cf1ed09a5`_
-status: stub
+## 2026-12-10 18:28 · assistantOS · 7e7a821
+**What:** When a Cloving agent run stops to ask a question, it now lands in Needs you on the board and in the Inbox as "Question waiting", and I can answer it right there with one button per option, or a text box when there are none. Before, only approvals showed up.
+**Why it matters:** Runs were quietly stalling on questions I didn't know about until I went to the terminal. Now everything the agents need from me is in one place.
+**Shareable:** no (the question UI was redesigned in #110 and #113; post the final version)
+**Tags:** #new-feature #cloving #agents
+_14 files changed, 462 insertions(+), 24 deletions(-) · branch `cloving/task-232cf1ed09a5`, merged to `main` (#106)_
+status: enriched
 
-## 2026-12-10 18:15 · task-8620effa5ed6 · 550a00e
-**What:** Keep the PRs merged placeholder as tall as the chart it stands in for (#105)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_5 files changed, 77 insertions(+), 9 deletions(-) · branch `cloving/task-8620effa5ed6`_
-status: stub
+## 2026-12-10 17:36 · assistantOS · cb44c94, 48fe5ea, b726789, 550a00e
+**What:** The Projects overview now opens on a bar chart of pull requests merged, one bar per hour for Today and per day otherwise, each bar split by repo in its own colour. Hover, tap or slide a finger across to see the count per repo. Three follow-up rounds made it easy to use on a phone (the whole chart is one touch surface, so the thin hourly bars aren't guesswork), stopped the count card covering the heading, and stopped the page jumping when the data loads.
+**Why it matters:** The Inbox already tells me what's waiting on me, so the overview should answer "how much is shipping, and where" at a glance. With agents opening PRs across six repos, a chart says that faster than a table. Built without a chart library.
+**Shareable:** yes — the overview with the chart on Today and on a week, a phone clip of a finger sliding across the bars, and the stacked colours by repo.
+**Tags:** #new-feature #ui #dashboard #cloving
+_4 commits, 24 files changed, 673 insertions(+), 106 deletions(-) · branch `cloving/task-8620effa5ed6`, merged to `main` (#105)_
+status: enriched
 
-## 2026-12-10 17:51 · task-8620effa5ed6 · b726789
-**What:** Keep room above the PRs merged chart for its count card; pin the bar a finger slides back to (#105)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_3 files changed, 49 insertions(+), 8 deletions(-) · branch `cloving/task-8620effa5ed6`_
-status: stub
-
-## 2026-12-10 17:43 · task-8620effa5ed6 · 48fe5ea
-**What:** Make the PRs merged chart easy to tap on a phone and close cleanly (#105)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_6 files changed, 127 insertions(+), 10 deletions(-) · branch `cloving/task-8620effa5ed6`_
-status: stub
-
-## 2026-12-10 17:36 · task-8620effa5ed6 · cb44c94
-**What:** Chart PRs merged on the Projects overview in place of Needs you (#105)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_10 files changed, 420 insertions(+), 79 deletions(-) · branch `cloving/task-8620effa5ed6`_
-status: stub
-
-## 2026-12-10 17:15 · task-b2fed40a172d · 67c95dd
-**What:** Restore the touch-adjustment lesson and drop the duplicate check lesson (#104)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_1 file changed, 1 insertion(+), 1 deletion(-) · branch `cloving/task-b2fed40a172d`_
-status: stub
-
-## 2026-12-10 17:14 · task-b2fed40a172d · b95e077
-**What:** Keep the openGardenApp comment on its function; note a check-failure lesson (#104)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_2 files changed, 5 insertions(+), 5 deletions(-) · branch `cloving/task-b2fed40a172d`_
-status: stub
-
-## 2026-12-10 17:13 · task-b2fed40a172d · 09ce647
-**What:** Keep the openGardenApp comment on its function; note a check-failure lesson (#104)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_2 files changed, 2 insertions(+), 1 deletion(-) · branch `cloving/task-b2fed40a172d`_
-status: stub
-
-## 2026-12-10 16:59 · task-b2fed40a172d · 0656a4b
-**What:** Drag Cloving board cards between Backlog and Queued (#104)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_3 files changed, 268 insertions(+), 7 deletions(-) · branch `cloving/task-b2fed40a172d`_
-status: stub
+## 2026-12-10 16:59 · assistantOS · 0656a4b, 09ce647, b95e077, 67c95dd
+**What:** Cards on the Cloving board can now be dragged between Backlog and Queued. Dropping a card in Queued hands it to the agents; dragging it back holds it. A tap still opens the card, a vertical swipe still scrolls on a phone, and if the request fails the card slides back with an error. Three small follow-ups tidied a code comment and the agent's lessons file.
+**Why it matters:** Queuing work is the main thing I do on that board, and dragging a card into a column is the gesture everyone already knows from Trello. Before it was a small icon button per card.
+**Shareable:** yes — a short clip dragging a card from Backlog to Queued and back, on desktop and on a phone.
+**Tags:** #new-feature #ui #ux #cloving
+_4 commits, 3 files changed, 276 insertions(+), 14 deletions(-) · branch `cloving/task-b2fed40a172d`, merged to `main` (#104); 09ce647 was superseded by b95e077_
+status: enriched
 
 ## 2026-12-10 16:11 · assistantOS · d46fdef
 **What:** Queued a change to the new Projects overview: drop the "Needs you" list at the top and put a bar chart of PRs merged per day there instead, each bar split by repo. The numbers table below stays.
