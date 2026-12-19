@@ -24,7 +24,7 @@ Entry format lives in
 _5 files changed, 388 insertions(+), 1 deletion(-) · branch `cloving/task-7e52d4b73166`_
 status: stub
 
-## 2026-12-19 09:05 · movethink-onboarding · c7b4b02
+## 2026-12-19 09:05 · movethink-onboarding · c7b4b02, 6cc24fd
 **What:** Wrote down the decision to add a "send yourself the weekly reminder now" button to movethink's admin tools, and queued the work as a ticket for the build agents.
 **Why it matters:** Bookkeeping: the button itself isn't built yet. Worth a post once it ships, alongside the reminder.
 **Shareable:** no
