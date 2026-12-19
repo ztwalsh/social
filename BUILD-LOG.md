@@ -16,13 +16,37 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-19 09:05 · task-7e52d4b73166 · d4ef664
-**What:** Read a person's recent projects, last three 1:1s and open action items
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_5 files changed, 388 insertions(+), 1 deletion(-) · branch `cloving/task-7e52d4b73166`_
-status: stub
+## 2026-12-19 09:58 · assistantOS · 5a9f3ee
+**What:** Decided that my assistant's project board gets two buttons for getting the build agents unstuck: "Start now" on a queued ticket, and "Restart the queue" when the queue has stopped. Queued it as a ticket for the agents.
+**Why it matters:** The agents' queue gives up after one failed network call and waits for me to restart it from the terminal. That happened several times in one morning. Bookkeeping for now; the post is when the buttons ship.
+**Shareable:** no
+**Tags:** #product-decision #agents #reliability
+_1 file changed, 12 insertions(+) · branch `main`_
+status: enriched
+
+## 2026-12-19 09:49 · assistantOS · d4ef664, 372b774, 6a8a165
+**What:** Rebuilt the person page in my assistant. It used to show a long list of every topic from every meeting someone was in. Now it shows three things, read straight from my 1:1 notes: the projects we've talked about lately, a two-line summary of each of our last three 1:1s, and the open action items, each with a box to tick it done (with Undo). The build agents did all three tickets one after another.
+**Why it matters:** The old page was noise: lots of topics, and you couldn't tell which ones were about this person. The fix came from changing the note-taking step, not adding more AI. The transcript skill now writes a one-line summary when it saves a 1:1, so the page just reads the notes, with no extra AI call and nothing new leaving the laptop.
+**Shareable:** yes. Before and after of the person page, with invented names only.
+**Tags:** #new-feature #ux #agents #local-first
+_16 files changed across three merged PRs · branches `cloving/task-7e52d4b73166`, `cloving/task-2edbc40f5e5f`, `cloving/task-5ae048352f7c`_
+status: enriched
+
+## 2026-12-19 09:18 · assistantOS · 614523b
+**What:** A build agent brainstormed its own intake screen. For the "describe what you want and approve a plan" idea, it drew five wireframes: the dialog growing into the plan, a composer on the board, a plan page, a conversation, and an outline. It had them checked twice by a reviewer agent and wrote a memo recommending the plan page.
+**Why it matters:** The agents are designing the screen that will feed them work, and they show their options before building anything, the way a designer would.
+**Shareable:** yes. The five wireframes side by side in the playground.
+**Tags:** #agents #ux #brainstorm #wireframes
+_24 files changed, 532 insertions(+), 1 deletion(-) · branch `cloving/task-d0e1f8c28d18`_
+status: enriched
+
+## 2026-12-19 09:09 · movethink-website · a769dc0
+**What:** The glowing bands of light on movethink's home and privacy pages are now warm only: no pink or blue. Red ran toward magenta, so it got a warm version too. The original glow lab is untouched.
+**Why it matters:** A small colour call, but the site's light now reads as one consistent warm sunset instead of drifting into cool tones band to band.
+**Shareable:** yes. Home page before and after, bands in view.
+**Tags:** #polish #color #web
+_7 files changed, 173 insertions(+), 11 deletions(-) · branch `cloving/task-5b47cdf4fa73`_
+status: enriched
 
 ## 2026-12-19 09:05 · movethink-onboarding · c7b4b02, 6cc24fd
 **What:** Wrote down the decision to add a "send yourself the weekly reminder now" button to movethink's admin tools, and queued the work as a ticket for the build agents.
@@ -40,13 +64,13 @@ status: enriched
 _1 file changed, 20 insertions(+) · branch `main`_
 status: enriched
 
-## 2026-12-19 08:53 · task-2d5b0639fdc1 · 4dd3c20
-**What:** Lessons: an operations-only issue has no code work for Cloving
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
+## 2026-12-19 08:53 · Cloving lessons · 4dd3c20
+**What:** The build agents wrote down a lesson for themselves: an issue that's only about operations (restarting something, say) has no code for them to change.
+**Why it matters:** Plumbing. The agents keep a notes file of what earlier runs learned, and this is one line in it. _(reconstructed from commit metadata)_
+**Shareable:** no
+**Tags:** #agents #plumbing
 _1 file changed, 1 insertion(+) · branch `cloving/task-2d5b0639fdc1`_
-status: stub
+status: enriched
 
 ## 2026-12-19 08:49 · movethink-onboarding · dee0f0f
 **What:** Five fixes to movethink's new onboarding, from a test where 50 AI evaluators playing different kinds of people tried two versions of it. There's now a "Type it instead" link next to Record for the first entry. Switching a goal between week, month and year keeps the same pace (12 miles a week becomes 50 a month) instead of resetting. You can tap the distance and type it. The app says why iOS is about to ask for the microphone before it does. And the welcome screen says "You talk, it writes it down."
