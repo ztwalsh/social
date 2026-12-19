@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 08:26 · movethink-website · 33908ca
+**What:** Renamed the "App opens and screens" item in the movethink admin dashboard's side menu to "App opens", so it fits on one line like the rest.
+**Why it matters:** Small polish: it was the only menu item that wrapped to two lines, which broke the menu's rhythm. Minor; not worth its own post.
+**Shareable:** no
+**Tags:** #polish #ui #admin
+_3 files changed, 14 insertions(+), 4 deletions(-) · branch `main`_
+status: enriched
+
 ## 2026-12-19 08:05 · movethink-onboarding · 8a0f02e
 **What:** New movethink accounts now start with "tap then talk" onboarding instead of a single "Set a goal" form: tap an activity, set a distance over a week, month or year with a stepper, confirm the goal, get offered a once-a-week Sunday-evening reminder, then optionally tell the app about your last run, walk, ride or swim out loud and see it read back as a "Your first entry" card before it saves.
 **Why it matters:** The old form asked for a goal and left you on an empty app. Now you finish setup with a goal, a gentle nudge to come back, and one real entry already in, and voice shows up at the one moment it's best at (telling the story of a workout) instead of everywhere. This is the direction picked from last week's brainstorm, chosen after running it on my own phone through an admin-only preview mode that walks the whole flow without saving anything.
