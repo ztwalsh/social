@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 08:49 · movethink-onboarding · dee0f0f
+**What:** Five fixes to movethink's new onboarding, from a test where 50 AI evaluators playing different kinds of people tried two versions of it. There's now a "Type it instead" link next to Record for the first entry. Switching a goal between week, month and year keeps the same pace (12 miles a week becomes 50 a month) instead of resetting. You can tap the distance and type it. The app says why iOS is about to ask for the microphone before it does. And the welcome screen says "You talk, it writes it down."
+**Why it matters:** The test was clear that tapping beats talking for setting a goal (49 of 50), but also that 44 of 50 would skip the voice entry at the end, which is the app's best moment. These fixes go after the reasons people gave: no way to type, a number that kept resetting, a slow stepper, and two permission prompts arriving with no warning. Running a simulated panel before real users is a cheap way to find the obvious friction first.
+**Shareable:** yes: the week/month/year switch converting the number, "Type it instead" beside Record, and a chart of the test results (49 of 50, 44 of 50 skip)
+**Tags:** #onboarding #ux-research #voice #ios #movethink
+_8 files changed, 318 insertions(+), 78 deletions(-) · branch `onboarding-test-followups`_
+status: enriched
+
 ## 2026-12-19 08:37 · assistantOS · 52e8fd6
 **What:** Settled what a person's page in my assistant should show: the projects we've talked about lately, a short summary of our last three 1:1s, and the action items still open. It replaces a long list of every topic from every meeting they were in. People can also be starred so the ones I care about stay at the top. Queued as four tickets for the agents to build.
 **Why it matters:** The old page tried to be clever with an AI digest and ended up noisy. The better answer was to read what my note-saving process already writes down, so the page is instant and nothing extra leaves my machine.
