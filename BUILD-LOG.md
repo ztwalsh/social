@@ -16,6 +16,30 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 08:05 · movethink-onboarding · 8a0f02e
+**What:** New movethink accounts now start with "tap then talk" onboarding instead of a single "Set a goal" form: tap an activity, set a distance over a week, month or year with a stepper, confirm the goal, get offered a once-a-week Sunday-evening reminder, then optionally tell the app about your last run, walk, ride or swim out loud and see it read back as a "Your first entry" card before it saves.
+**Why it matters:** The old form asked for a goal and left you on an empty app. Now you finish setup with a goal, a gentle nudge to come back, and one real entry already in, and voice shows up at the one moment it's best at (telling the story of a workout) instead of everywhere. This is the direction picked from last week's brainstorm, chosen after running it on my own phone through an admin-only preview mode that walks the whole flow without saving anything.
+**Shareable:** yes — the distance stepper with Week/Month/Year, the reminder offer, recording the first entry, and the "Your first entry" card; ideally a short screen recording of the whole flow.
+**Tags:** #new-feature #ui #design #ai #movethink
+_15 files changed, 1276 insertions(+), 226 deletions(-) · branch `onboarding-tap-then-talk` (PR #23)_
+status: enriched
+
+## 2026-12-15 09:58 · design-context · 4b72052, e548d82, b4fb555, a2c89b6
+**What:** Turned the winning format from the context test into a short recommendation people can act on: two layers (a central repo for slow-changing direction, local files with each project for the day-to-day), why each element earns its place, and the evidence moved to an appendix with links to every round's report and the slides.
+**Why it matters:** Seven rounds of grades don't persuade anyone on their own; a one-page "here's the structure, here's why" does. It also says plainly what's still open (where local context lives) instead of pretending it's settled.
+**Shareable:** no — internal work repo. The general idea (split agent context into slow central direction and fast local status) could be posted later in my own words if work is fine with it.
+**Tags:** #content #ai #design #dx
+_1 file changed, 198 insertions(+), 127 deletions(-) across 4 commits · branch `main`_
+status: enriched
+
+## 2026-12-14 19:40 · design-context · 2aa446f, fd83865, 9dcb195, 2bc299c, ced67e0, 1c1de9c, 92a9176, 59774ac, ec8ad22, 0d96525, 220abd4
+**What:** Ran a seven-round experiment in one evening on how to write product and design context so coding agents make good design calls. Each round built a new candidate format from the last round's feedback, ran it and a fixed control against the same scenarios, had the answers graded blind, and kept the winner; the last round checked the best two formats against 16 new scenarios nobody had tuned for. Both held up (about +2 points over today's structure), and the recommendation is the round-6 format: one short status file per surface, a clear precedence rule, named owners, and "stop and ask" lines only for questions that are actually open.
+**Why it matters:** Everyone is writing AGENTS.md files on instinct. This put numbers on what helps: explicit statuses (decided, proposed, exploring) and a default to build while waiting on an answer beat long prose, and a held-out set showed the gains weren't just overfitting to the test.
+**Shareable:** no — internal work repo with internal project content. The method (blind-graded rounds, a fixed control, a held-out check at the end) is a possible future post in general terms if work is fine with it.
+**Tags:** #experiment #ai #design #dx
+_536 files changed, 147919 insertions(+) across 11 commits · branch `main`_
+status: enriched
+
 ## 2026-12-13 21:33 · movethink-app · b3cc3b7
 **What:** Signing in with Google on the movethink iPhone app now goes through Google's own iOS sign-in instead of a web page run by the app's backend. The iOS "wants to use … to sign in" alert now says google.com, and Google's account picker names movethink.
 **Why it matters:** Before, both screens showed a raw backend address (a string of random letters followed by .supabase.co), which is exactly what a phishing page looks like. The first thing a new person sees when they sign up shouldn't make them wonder if they're being scammed. Not tested on a device yet, and it needs one setting turned on in the backend before it works.
