@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 08:37 · assistantOS · 52e8fd6
+**What:** Settled what a person's page in my assistant should show: the projects we've talked about lately, a short summary of our last three 1:1s, and the action items still open. It replaces a long list of every topic from every meeting they were in. People can also be starred so the ones I care about stay at the top. Queued as four tickets for the agents to build.
+**Why it matters:** The old page tried to be clever with an AI digest and ended up noisy. The better answer was to read what my note-saving process already writes down, so the page is instant and nothing extra leaves my machine.
+**Shareable:** no (a decision record; worth a post once the rebuilt page ships)
+**Tags:** #memory #product-decision #agents
+_1 file changed, 28 insertions(+), 2 deletions(-) · branch `main`_
+status: enriched
+
 ## 2026-12-19 08:26 · movethink-website · 33908ca
 **What:** Renamed the "App opens and screens" item in the movethink admin dashboard's side menu to "App opens", so it fits on one line like the rest.
 **Why it matters:** Small polish: it was the only menu item that wrapped to two lines, which broke the menu's rhythm. Minor; not worth its own post.
