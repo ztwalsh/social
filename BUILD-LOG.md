@@ -16,7 +16,47 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-19 14:47 · movethink-onboarding · ca970de
+## 2026-12-19 15:46 · task-e603d4abc782 · 73ff3a0
+**What:** Plan Cloving tickets from a description, and revise a plan on request (#121)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_7 files changed, 549 insertions(+), 3 deletions(-) · branch `cloving/task-e603d4abc782`_
+status: stub
+
+## 2026-12-19 15:43 · task-8600ae9d2ce9 · a0d7f2d
+**What:** Onboarding: new look for welcome, goal, goal confirmation and reminder (#29)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_6 files changed, 227 insertions(+), 109 deletions(-) · branch `cloving/task-8600ae9d2ce9`_
+status: stub
+
+## 2026-12-19 15:31 · task-d0e1f8c28d18 · a9dc6d4
+**What:** Measure the paused phone header after the projects list has closed
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_2 files changed, 4 insertions(+), 2 deletions(-) · branch `cloving/task-d0e1f8c28d18`_
+status: stub
+
+## 2026-12-19 15:30 · task-5ae048352f7c · 6384a94
+**What:** Measure the paused phone header only once the projects list has slid shut
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_1 file changed, 9 insertions(+) · branch `cloving/task-5ae048352f7c`_
+status: stub
+
+## 2026-12-19 15:13 · task-8a4556a3cf00 · 353f4cf
+**What:** Loading and sign-in screens show the logo, to match Figma (#28)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_8 files changed, 108 insertions(+), 8 deletions(-) · branch `cloving/task-8a4556a3cf00`_
+status: stub
+
+## 2026-12-19 14:47 · movethink-onboarding · ca970de, da8a0ce
 **What:** Wrote down the call to rebuild movethink's loading screen, sign-in and onboarding to match a fresh set of Figma screens, including what the new designs drop from earlier today's fixes.
 **Why it matters:** Bookkeeping: the decision log, not the build. The redesign itself is queued as four Cloving tickets (#28 to #31) and is worth a post when it lands.
 **Shareable:** no
