@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 09:05 · task-7e52d4b73166 · d4ef664
+**What:** Read a person's recent projects, last three 1:1s and open action items
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_5 files changed, 388 insertions(+), 1 deletion(-) · branch `cloving/task-7e52d4b73166`_
+status: stub
+
+## 2026-12-19 09:05 · movethink-onboarding · c7b4b02
+**What:** Wrote down the decision to add a "send yourself the weekly reminder now" button to movethink's admin tools, and queued the work as a ticket for the build agents.
+**Why it matters:** Bookkeeping: the button itself isn't built yet. Worth a post once it ships, alongside the reminder.
+**Shareable:** no
+**Tags:** #product-decision #agents #notifications
+_1 file changed, 11 insertions(+) · branch `onboarding-test-followups`_
+status: enriched
+
 ## 2026-12-19 08:56 · assistantOS · 60f612d
 **What:** Decided to replace the "new ticket" form in my assistant with one open box: I describe what I want, the agents break it into a plan of tickets, I approve it, and the tickets get created. Queued a vision ticket where an agent brainstorms the UX first, plus three build tickets that wait on it.
 **Why it matters:** Filling in title, files, why and acceptance criteria one ticket at a time is the PM work the agents are better at. The fun part: the agents design their own intake screen before building it.
