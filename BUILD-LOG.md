@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 08:56 · assistantOS · 60f612d
+**What:** Decided to replace the "new ticket" form in my assistant with one open box: I describe what I want, the agents break it into a plan of tickets, I approve it, and the tickets get created. Queued a vision ticket where an agent brainstorms the UX first, plus three build tickets that wait on it.
+**Why it matters:** Filling in title, files, why and acceptance criteria one ticket at a time is the PM work the agents are better at. The fun part: the agents design their own intake screen before building it.
+**Shareable:** yes, once the vision ticket's brainstorm lands (the playground ideas side by side)
+**Tags:** #agents #ux #new-feature #product-decision
+_1 file changed, 20 insertions(+) · branch `main`_
+status: enriched
+
+## 2026-12-19 08:53 · task-2d5b0639fdc1 · 4dd3c20
+**What:** Lessons: an operations-only issue has no code work for Cloving
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_1 file changed, 1 insertion(+) · branch `cloving/task-2d5b0639fdc1`_
+status: stub
+
 ## 2026-12-19 08:49 · movethink-onboarding · dee0f0f
 **What:** Five fixes to movethink's new onboarding, from a test where 50 AI evaluators playing different kinds of people tried two versions of it. There's now a "Type it instead" link next to Record for the first entry. Switching a goal between week, month and year keeps the same pace (12 miles a week becomes 50 a month) instead of resetting. You can tap the distance and type it. The app says why iOS is about to ask for the microphone before it does. And the welcome screen says "You talk, it writes it down."
 **Why it matters:** The test was clear that tapping beats talking for setting a goal (49 of 50), but also that 44 of 50 would skip the voice entry at the end, which is the app's best moment. These fixes go after the reasons people gave: no way to type, a number that kept resetting, a slow stepper, and two permission prompts arriving with no warning. Running a simulated panel before real users is a cheap way to find the obvious friction first.
