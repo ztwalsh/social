@@ -16,6 +16,70 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-19 14:47 · movethink-onboarding · ca970de
+**What:** Wrote down the call to rebuild movethink's loading screen, sign-in and onboarding to match a fresh set of Figma screens, including what the new designs drop from earlier today's fixes.
+**Why it matters:** Bookkeeping: the decision log, not the build. The redesign itself is queued as four Cloving tickets (#28 to #31) and is worth a post when it lands.
+**Shareable:** no
+**Tags:** #docs #onboarding #design
+_1 file changed, 25 insertions(+), 3 deletions(-) · branch `brain-onboarding-figma`_
+status: enriched
+
+## 2026-12-19 12:22 · task-d0e1f8c28d18 · e84ae4c
+**What:** Keep the option picker's decision memo for #120 on the branch
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_1 file changed, 67 insertions(+) · branch `cloving/task-d0e1f8c28d18`_
+status: stub
+
+## 2026-12-19 12:17 · task-5ae048352f7c · 036e5c3
+**What:** Merge main: keep people stars alongside ticking action items done
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_21 files changed, 800 insertions(+), 128 deletions(-) · branch `cloving/task-5ae048352f7c`_
+status: stub
+
+## 2026-12-19 11:02 · task-e4053845a22d · 8922471
+**What:** Keep the stopped-queue line when the spend limit is also reached, and keep New Ticket on the right on a phone
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_3 files changed, 13 insertions(+), 3 deletions(-) · branch `cloving/task-e4053845a22d`_
+status: stub
+
+## 2026-12-19 10:56 · task-e4053845a22d · df0b36f
+**What:** Keep the paused header clear of Refresh on a phone, and say a stopped queue needs a restart
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_4 files changed, 44 insertions(+), 12 deletions(-) · branch `cloving/task-e4053845a22d`_
+status: stub
+
+## 2026-12-19 10:31 · task-e4053845a22d · 90f2c6a
+**What:** Say at once when a queue restart fails, and give the stopped banner a phone-size button
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_4 files changed, 47 insertions(+), 5 deletions(-) · branch `cloving/task-e4053845a22d`_
+status: stub
+
+## 2026-12-19 10:23 · task-e4053845a22d · e735101
+**What:** Start a queued ticket now and restart a stopped queue from the board
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_10 files changed, 361 insertions(+), 31 deletions(-) · branch `cloving/task-e4053845a22d`_
+status: stub
+
+## 2026-12-19 10:04 · task-915534eff22c · eb3d408
+**What:** Star people in Memory so they stay at the top of the list
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_10 files changed, 332 insertions(+), 86 deletions(-) · branch `cloving/task-915534eff22c`_
+status: stub
+
 ## 2026-12-19 09:58 · assistantOS · 5a9f3ee
 **What:** Decided that my assistant's project board gets two buttons for getting the build agents unstuck: "Start now" on a queued ticket, and "Restart the queue" when the queue has stopped. Queued it as a ticket for the agents.
 **Why it matters:** The agents' queue gives up after one failed network call and waits for me to restart it from the terminal. That happened several times in one morning. Bookkeeping for now; the post is when the buttons ship.
