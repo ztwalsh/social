@@ -16,6 +16,30 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-21 13:14 · movethink-app · 086d3ed
+**What:** The "log your first run" step in movethink's onboarding now offers three choices: Later, Type it, and Record. Before, it was record-by-voice or skip.
+**Why it matters:** Not everyone wants to talk to their phone on day one. Typing gives them a quiet way to log a first run, so fewer people skip the step entirely.
+**Shareable:** yes. The first-entry step on device showing the three buttons; tapping Type it.
+**Tags:** #onboarding #ios #new-feature
+_5 files changed, 222 insertions(+), 46 deletions(-) · branch `cloving/task-e6be0861f713`_
+status: enriched
+
+## 2026-12-21 12:36 · assistantOS · 21fcc70, 71da12f
+**What:** On a project's Kanban board in my assistant app, only the board scrolls sideways now. Before, the whole page scrolled with it, so the project title slid off the left edge whenever I looked at the Done column.
+**Why it matters:** A small layout bug that made the page feel broken every time I opened it on a laptop screen. I asked for it as a one-line ticket and the agent queue built and merged it within the hour.
+**Shareable:** yes. Board scrolled right, before (title cut off) and after (title stays put).
+**Tags:** #polish #ui #bugfix #cloving
+_5 files changed · branch `main`_
+status: enriched
+
+## 2026-12-21 11:42 · movethink-website · 00d3b1e
+**What:** Kept the site's image fallback in step with the new softer orange light behind the "Mood over miles." panel, and removed the old image nothing used.
+**Why it matters:** Plumbing behind the glow fix logged earlier today; nothing new to see.
+**Shareable:** no
+**Tags:** #plumbing #web
+_8 files changed, 27 insertions(+), 12 deletions(-) · branch `cloving/task-5af422f5cec5`_
+status: enriched
+
 ## 2026-12-21 10:16 · movethink-onboarding · cf7c302, 1bed148
 **What:** Logged a design revision made by marking up a phone screenshot: the "log your first run" step in onboarding gets a "Type it" button next to "Later" and "Record", for people who'd rather not talk to their phone. Also logged that Home's empty state should invite a first activity with the same two buttons.
 **Why it matters:** Decision-log housekeeping; the actual button ships in a later ticket. Minor on its own.
@@ -24,13 +48,13 @@ Entry format lives in
 _1 file changed · branch `brain-first-entry-type-it`_
 status: enriched
 
-## 2026-12-21 09:24 · task-ab70e155ad59 · ac68c3e
-**What:** Route map reads in the unit picked in onboarding (#30)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
+## 2026-12-21 09:24 · movethink-app · ac68c3e
+**What:** If you pick kilometers during onboarding, the route map for your first run now shows kilometers too. It was still showing miles from the saved default.
+**Why it matters:** A first-run bug that quietly told new users their choice didn't stick. Small, but it's the first screen after they made the choice.
+**Shareable:** no
+**Tags:** #bugfix #onboarding #ios
 _4 files changed, 26 insertions(+), 6 deletions(-) · branch `cloving/task-ab70e155ad59`_
-status: stub
+status: enriched
 
 ## 2026-12-21 08:58 · movethink-website · 3109491
 **What:** The orange light behind the "Mood over miles." panel on movethink's home page now spreads out and fades into the page, the same way the light behind the talk panel does. Before, it was cropped narrow, so its edge showed as a bright, hard streak down the side.
