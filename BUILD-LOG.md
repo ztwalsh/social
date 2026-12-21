@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-21 10:16 · movethink-onboarding · cf7c302
+**What:** Logged a design revision made by marking up a phone screenshot: the "log your first run" step in onboarding gets a "Type it" button next to "Later" and "Record", for people who'd rather not talk to their phone.
+**Why it matters:** Decision-log housekeeping; the actual button ships in a later ticket. Minor on its own.
+**Shareable:** no
+**Tags:** #decision-log #onboarding
+_1 file changed · branch `brain-first-entry-type-it`_
+status: enriched
+
+## 2026-12-21 09:24 · task-ab70e155ad59 · ac68c3e
+**What:** Route map reads in the unit picked in onboarding (#30)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_4 files changed, 26 insertions(+), 6 deletions(-) · branch `cloving/task-ab70e155ad59`_
+status: stub
+
 ## 2026-12-21 08:58 · movethink-website · 3109491
 **What:** The orange light behind the "Mood over miles." panel on movethink's home page now spreads out and fades into the page, the same way the light behind the talk panel does. Before, it was cropped narrow, so its edge showed as a bright, hard streak down the side.
 **Why it matters:** The whole look of the site is soft light melting into black, and one panel had a visible seam in it. I put two backgrounds side by side, said this one spreads and blends far better, make the orange one like it, and that's now what's live.
