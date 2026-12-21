@@ -16,45 +16,61 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-19 15:46 · task-e603d4abc782 · 73ff3a0
-**What:** Plan Cloving tickets from a description, and revise a plan on request (#121)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_7 files changed, 549 insertions(+), 3 deletions(-) · branch `cloving/task-e603d4abc782`_
-status: stub
+## 2026-12-21 08:58 · movethink-website · 3109491
+**What:** The orange light behind the "Mood over miles." panel on movethink's home page now spreads out and fades into the page, the same way the light behind the talk panel does. Before, it was cropped narrow, so its edge showed as a bright, hard streak down the side.
+**Why it matters:** The whole look of the site is soft light melting into black, and one panel had a visible seam in it. I put two backgrounds side by side, said this one spreads and blends far better, make the orange one like it, and that's now what's live.
+**Shareable:** yes. Before/after of the "Mood over miles." panel: the hard orange streak, then the soft spread.
+**Tags:** #polish #design #ui
+_4 files changed, 22 insertions(+), 9 deletions(-) · branch `main`_
+status: enriched
 
-## 2026-12-19 15:43 · task-8600ae9d2ce9 · a0d7f2d
-**What:** Onboarding: new look for welcome, goal, goal confirmation and reminder (#29)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_6 files changed, 227 insertions(+), 109 deletions(-) · branch `cloving/task-8600ae9d2ce9`_
-status: stub
+## 2026-12-21 08:49 · movethink-website · 5f3fc0e, 6d77eb0
+**What:** Every band of light on movethink's home and privacy pages now has a warm still image to show before the live light starts drawing (and for good on devices that can't draw it). The old violet, blue and magenta stills are gone, and one image that was stretched about 27% too wide now has the right shape.
+**Why it matters:** After the light went warm-only, a slow phone could still flash the old purple for a moment before the real light appeared. Small, but it's the first thing some visitors see. Built by the agents on its own branch, not merged yet.
+**Shareable:** no
+**Tags:** #polish #perf #design
+_19 files changed, 80 insertions(+), 19 deletions(-) across 2 commits · branch `cloving/task-5af422f5cec5` (closes #37)_
+status: enriched
 
-## 2026-12-19 15:31 · task-d0e1f8c28d18 · a9dc6d4
-**What:** Measure the paused phone header after the projects list has closed
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_2 files changed, 4 insertions(+), 2 deletions(-) · branch `cloving/task-d0e1f8c28d18`_
-status: stub
+## 2026-12-21 00:06 · movethink-app · 014b489, 9962a2d, d397715, 8bc50a2
+**What:** The onboarding step where you set your goal distance got its new look from the Figma frames (activity name as the headline, Weekly / Monthly / Annually chips, a big number), plus a new Miles / Kilometers switch. Pick kilometers and the goal, the Home screen and your first entry all use kilometers right away.
+**Why it matters:** Until now, anyone outside the US had to set a goal in miles and change units later in settings. Now it's asked at the moment it matters, and the app never opens in the wrong unit while it waits on the network. On its branch with screenshots in both units, not merged yet.
+**Shareable:** yes. The goal step in miles and in kilometers, light and dark (the branch's screenshots).
+**Tags:** #new-feature #ui #onboarding #design
+_6 to 8 files changed per commit (184+/40-, 92+/18-, 4 screenshots) · branch `cloving/task-ab70e155ad59` (#30)_
+status: enriched
 
-## 2026-12-19 15:30 · task-5ae048352f7c · 6384a94
-**What:** Measure the paused phone header only once the projects list has slid shut
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_1 file changed, 9 insertions(+) · branch `cloving/task-5ae048352f7c`_
-status: stub
+## 2026-12-19 16:04 · movethink-website · 00d0d88, 46036a9, 9d24d2a
+**What:** A second build agent ran the "warm-only light" ticket at the same time as the first. By the time it finished, the first one's version had already shipped, so it merged main, kept the shipped version and dropped its own copy.
+**Why it matters:** Plumbing: two agents picked up the same ticket. The change itself is the warm-only light entry from earlier that day. The agent also wrote down a lesson so it checks main first next time.
+**Shareable:** no
+**Tags:** #agents #infra
+_14 files changed, 188 insertions(+), 195 deletions(-) at the merge · branch `cloving/task-ff77443db476` (#36, duplicate of PR #39)_
+status: enriched
 
-## 2026-12-19 15:13 · task-8a4556a3cf00 · 353f4cf
-**What:** Loading and sign-in screens show the logo, to match Figma (#28)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_8 files changed, 108 insertions(+), 8 deletions(-) · branch `cloving/task-8a4556a3cf00`_
-status: stub
+## 2026-12-19 15:46 · assistantOS · 73ff3a0, 25e9549, e2e1b52, 03f6ffa, 0215d4c
+**What:** In my assistant, "New ticket" on a project the agents build now opens one open box. I type or say what I want, the planner can ask me at most one question, and a plan of tickets comes back that I can rename, trim or change in plain words. Approving it creates the GitHub issues in order, with their dependencies, and says which ones start building now.
+**Why it matters:** Writing tickets one at a time was the slowest part of handing work to the agents. Now a sentence becomes a backlog. The planner runs locally with read-only tools and can't write to GitHub itself, and if creating the issues fails part way, a retry makes only the missing ones. The agents built it over three tickets, from a brainstorm they ran themselves.
+**Shareable:** yes. Typing a description, the plan coming back, editing it, Approve, then the board with the new tickets.
+**Tags:** #new-feature #agents #ai #ux
+_29 files changed across 5 commits (549+, 266+, 23+, 6+, 706+) · branches `cloving/task-e603d4abc782`, `cloving/task-897fc1ce6040`, `cloving/task-df473f2b7ae4` (#121, #122, #123)_
+status: enriched
+
+## 2026-12-19 15:43 · movethink-app · a0d7f2d, 16a876a
+**What:** movethink's first onboarding screens got their new look from Figma: big headlines with a grey line under them, slimmer buttons, a welcome that greets you by first name, new "start with a goal" rows, the goal shown as the same card you'll see on Home, and a "Want a reminder?" screen.
+**Why it matters:** Onboarding is the first impression of the app, and it had drifted from the designs. Now it matches them, and the goal you set looks like the real thing on Home before you've even finished. Merged into the app's main branch.
+**Shareable:** yes. Welcome, goal, goal confirmation and reminder screens before/after.
+**Tags:** #design #ui #onboarding #polish
+_6 files changed, 227 insertions(+), 109 deletions(-), plus a merge of main · branch `cloving/task-8600ae9d2ce9` (#29)_
+status: enriched
+
+## 2026-12-19 15:13 · movethink-app · 353f4cf
+**What:** movethink's loading screen and sign-in screen now show the real movethink logo, sized and placed as in the Figma frames. Sign-in used to show the name typed out in plain text.
+**Why it matters:** The logo is the brand, and the first two screens anyone sees weren't using it. Small, but it makes the app feel finished from the first second.
+**Shareable:** yes. Sign-in before/after, plus the loading screen, light and dark (screenshots are in the repo).
+**Tags:** #polish #design #ui
+_8 files changed, 108 insertions(+), 8 deletions(-) · branch `cloving/task-8a4556a3cf00` (#28)_
+status: enriched
 
 ## 2026-12-19 14:47 · movethink-onboarding · ca970de, da8a0ce
 **What:** Wrote down the call to rebuild movethink's loading screen, sign-in and onboarding to match a fresh set of Figma screens, including what the new designs drop from earlier today's fixes.
@@ -64,61 +80,21 @@ status: stub
 _1 file changed, 25 insertions(+), 3 deletions(-) · branch `brain-onboarding-figma`_
 status: enriched
 
-## 2026-12-19 12:22 · task-d0e1f8c28d18 · e84ae4c
-**What:** Keep the option picker's decision memo for #120 on the branch
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_1 file changed, 67 insertions(+) · branch `cloving/task-d0e1f8c28d18`_
-status: stub
+## 2026-12-19 10:23 · assistantOS · e735101, 90f2c6a, df0b36f, 8922471, 6384a94, a9dc6d4
+**What:** My assistant's project board now has the two buttons I asked for that morning. "Start now" on a queued ticket starts building it straight away, and when the agents' queue stops, the board says why and offers "Restart the queue". If a restart fails it says so at once, and it all fits on a phone.
+**Why it matters:** The queue kept stopping after one failed network call and waited for me to restart it from a terminal. Now it's one tap from my phone. Same day from decision to working buttons, plus a fix for a test that failed on timing.
+**Shareable:** yes. The board with the stopped-queue banner and Restart, and a queued card with Start now, on a phone.
+**Tags:** #new-feature #agents #reliability #ux
+_10 files changed, 361 insertions(+), 31 deletions(-) in the first of 6 commits · branches `cloving/task-e4053845a22d`, `cloving/task-5ae048352f7c`, `cloving/task-d0e1f8c28d18` (#128)_
+status: enriched
 
-## 2026-12-19 12:17 · task-5ae048352f7c · 036e5c3
-**What:** Merge main: keep people stars alongside ticking action items done
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_21 files changed, 800 insertions(+), 128 deletions(-) · branch `cloving/task-5ae048352f7c`_
-status: stub
-
-## 2026-12-19 11:02 · task-e4053845a22d · 8922471
-**What:** Keep the stopped-queue line when the spend limit is also reached, and keep New Ticket on the right on a phone
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_3 files changed, 13 insertions(+), 3 deletions(-) · branch `cloving/task-e4053845a22d`_
-status: stub
-
-## 2026-12-19 10:56 · task-e4053845a22d · df0b36f
-**What:** Keep the paused header clear of Refresh on a phone, and say a stopped queue needs a restart
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_4 files changed, 44 insertions(+), 12 deletions(-) · branch `cloving/task-e4053845a22d`_
-status: stub
-
-## 2026-12-19 10:31 · task-e4053845a22d · 90f2c6a
-**What:** Say at once when a queue restart fails, and give the stopped banner a phone-size button
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_4 files changed, 47 insertions(+), 5 deletions(-) · branch `cloving/task-e4053845a22d`_
-status: stub
-
-## 2026-12-19 10:23 · task-e4053845a22d · e735101
-**What:** Start a queued ticket now and restart a stopped queue from the board
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_10 files changed, 361 insertions(+), 31 deletions(-) · branch `cloving/task-e4053845a22d`_
-status: stub
-
-## 2026-12-19 10:04 · task-915534eff22c · eb3d408
-**What:** Star people in Memory so they stay at the top of the list
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_10 files changed, 332 insertions(+), 86 deletions(-) · branch `cloving/task-915534eff22c`_
-status: stub
+## 2026-12-19 10:04 · assistantOS · eb3d408, 036e5c3
+**What:** You can now star people in my assistant's Memory, and starred people stay at the top of the list. The star works from the list and from the person page, and search covers both groups.
+**Why it matters:** A small one: the few people I talk to most no longer get lost in a long alphabetical list. It uses the same star as projects already did.
+**Shareable:** no
+**Tags:** #new-feature #ux
+_10 files changed, 332 insertions(+), 86 deletions(-), plus a merge of main · branches `cloving/task-915534eff22c`, `cloving/task-5ae048352f7c` (#119)_
+status: enriched
 
 ## 2026-12-19 09:58 · assistantOS · 5a9f3ee
 **What:** Decided that my assistant's project board gets two buttons for getting the build agents unstuck: "Start now" on a queued ticket, and "Restart the queue" when the queue has stopped. Queued it as a ticket for the agents.
@@ -136,7 +112,7 @@ status: enriched
 _16 files changed across three merged PRs · branches `cloving/task-7e52d4b73166`, `cloving/task-2edbc40f5e5f`, `cloving/task-5ae048352f7c`_
 status: enriched
 
-## 2026-12-19 09:18 · assistantOS · 614523b
+## 2026-12-19 09:18 · assistantOS · 614523b, e84ae4c
 **What:** A build agent brainstormed its own intake screen. For the "describe what you want and approve a plan" idea, it drew five wireframes: the dialog growing into the plan, a composer on the board, a plan page, a conversation, and an outline. It had them checked twice by a reviewer agent and wrote a memo recommending the plan page.
 **Why it matters:** The agents are designing the screen that will feed them work, and they show their options before building anything, the way a designer would.
 **Shareable:** yes. The five wireframes side by side in the playground.
