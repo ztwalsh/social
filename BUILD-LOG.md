@@ -16,8 +16,8 @@ Entry format lives in
 
 <!-- entries below -->
 
-## 2026-12-21 10:16 · movethink-onboarding · cf7c302
-**What:** Logged a design revision made by marking up a phone screenshot: the "log your first run" step in onboarding gets a "Type it" button next to "Later" and "Record", for people who'd rather not talk to their phone.
+## 2026-12-21 10:16 · movethink-onboarding · cf7c302, 1bed148
+**What:** Logged a design revision made by marking up a phone screenshot: the "log your first run" step in onboarding gets a "Type it" button next to "Later" and "Record", for people who'd rather not talk to their phone. Also logged that Home's empty state should invite a first activity with the same two buttons.
 **Why it matters:** Decision-log housekeeping; the actual button ships in a later ticket. Minor on its own.
 **Shareable:** no
 **Tags:** #decision-log #onboarding
