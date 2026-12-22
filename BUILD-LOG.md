@@ -16,6 +16,38 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-22 12:34 · movethink-onboarding · 247cc4c
+**What:** Wrote down two onboarding tweaks after trying it on the phone: the goal screen asks miles or km before week/month/year and starts at a gentler 5 a week, and the reminder and "Want to log a run?" screens sit in the middle like the welcome screen.
+**Why it matters:** Internal decision log only; the actual change is queued as a ticket. Plumbing, not a post.
+**Shareable:** no
+**Tags:** #onboarding #decision-log
+_1 file changed, 26 insertions(+), 1 deletion(-) · branch `brain-onboarding-layout-revisions`_
+status: enriched
+
+## 2026-12-21 15:08 · task-112747fb7fe6 · e68cee4
+**What:** Home: empty Lately invites the first activity (#38)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_12 files changed, 241 insertions(+), 25 deletions(-) · branch `cloving/task-112747fb7fe6`_
+status: stub
+
+## 2026-12-21 14:05 · task-9ebb1688725a · 2b02759
+**What:** Save typed text before a reload, and as the page closes (#135)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_10 files changed, 194 insertions(+), 24 deletions(-) · branch `cloving/task-9ebb1688725a`_
+status: stub
+
+## 2026-12-21 13:58 · task-e6be0861f713 · c1550b0
+**What:** Onboarding: first-entry offer gets Later, Type it and Record (#36)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_12 files changed, 217 insertions(+), 46 deletions(-) · branch `cloving/task-e6be0861f713`_
+status: stub
+
 ## 2026-12-21 13:14 · movethink-app · 086d3ed
 **What:** The "log your first run" step in movethink's onboarding now offers three choices: Later, Type it, and Record. Before, it was record-by-voice or skip.
 **Why it matters:** Not everyone wants to talk to their phone on day one. Typing gives them a quiet way to log a first run, so fewer people skip the step entirely.
