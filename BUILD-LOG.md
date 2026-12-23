@@ -16,6 +16,22 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-23 08:26 · movethink-onboarding · d01ab80
+**What:** Noted the next onboarding tweak: on "Want to log a run?", Record goes on top with the same waveform icon as the app's record button, and "Later" becomes "Do it later".
+**Why it matters:** Decision log only; the change itself is a queued ticket. Not a post.
+**Shareable:** no
+**Tags:** #onboarding #decision-log
+_1 file changed, 15 insertions(+), 4 deletions(-) · branch `brain-offer-record-on-top`_
+status: enriched
+
+## 2026-12-22 13:18 · task-62a2cb5dad4c · ce60410
+**What:** Onboarding: span below units, lower starting goal, centered offers (#42)
+**Why it matters:** _(stub — enrich me)_
+**Shareable:** ?
+**Tags:**
+_22 files changed, 238 insertions(+), 43 deletions(-) · branch `cloving/task-62a2cb5dad4c`_
+status: stub
+
 ## 2026-12-22 12:34 · movethink-onboarding · 247cc4c
 **What:** Wrote down two onboarding tweaks after trying it on the phone: the goal screen asks miles or km before week/month/year and starts at a gentler 5 a week, and the reminder and "Want to log a run?" screens sit in the middle like the welcome screen.
 **Why it matters:** Internal decision log only; the actual change is queued as a ticket. Plumbing, not a post.
