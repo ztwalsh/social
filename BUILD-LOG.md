@@ -16,6 +16,14 @@ Entry format lives in
 
 <!-- entries below -->
 
+## 2026-12-23 09:02 · movethink-app · 8b6a73d
+**What:** On movethink's "log your first run" screen, Record is now the big button on top, with the same waveform icon as the app's record button. Type it and Do it later sit side by side below.
+**Why it matters:** Talking through a workout is the main way to log one, so the screen now leads with it. Using the same icon teaches people what to look for later.
+**Shareable:** yes — before/after of the three buttons; the waveform icon here next to the one in the tab bar.
+**Tags:** #polish #ui #design
+_15 files changed, 111 insertions(+), 34 deletions(-) · branch `cloving/task-c6d977c2edc7`_
+status: enriched
+
 ## 2026-12-23 08:26 · movethink-onboarding · d01ab80
 **What:** Noted the next onboarding tweak: on "Want to log a run?", Record goes on top with the same waveform icon as the app's record button, and "Later" becomes "Do it later".
 **Why it matters:** Decision log only; the change itself is a queued ticket. Not a post.
@@ -24,13 +32,13 @@ Entry format lives in
 _1 file changed, 15 insertions(+), 4 deletions(-) · branch `brain-offer-record-on-top`_
 status: enriched
 
-## 2026-12-22 13:18 · task-62a2cb5dad4c · ce60410
-**What:** Onboarding: span below units, lower starting goal, centered offers (#42)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
+## 2026-12-22 13:18 · movethink-app · ce60410
+**What:** movethink's goal setup now asks for miles or kilometers before weekly, monthly or annually, and starting goals are half what they were (5 a week for a run or walk). The reminder and first-entry screens are centered too.
+**Why it matters:** A big default goal can put someone off before their first run. Starting lower makes the goal feel doable, and the questions come in a more natural order.
+**Shareable:** yes — the goal screen before/after, showing the new order and the lower starting number.
+**Tags:** #polish #ui #design
 _22 files changed, 238 insertions(+), 43 deletions(-) · branch `cloving/task-62a2cb5dad4c`_
-status: stub
+status: enriched
 
 ## 2026-12-22 12:34 · movethink-onboarding · 247cc4c
 **What:** Wrote down two onboarding tweaks after trying it on the phone: the goal screen asks miles or km before week/month/year and starts at a gentler 5 a week, and the reminder and "Want to log a run?" screens sit in the middle like the welcome screen.
@@ -40,31 +48,23 @@ status: stub
 _1 file changed, 26 insertions(+), 1 deletion(-) · branch `brain-onboarding-layout-revisions`_
 status: enriched
 
-## 2026-12-21 15:08 · task-112747fb7fe6 · e68cee4
-**What:** Home: empty Lately invites the first activity (#38)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
+## 2026-12-21 15:08 · movethink-app · e68cee4
+**What:** movethink's home screen no longer starts out blank. With nothing logged yet, it shows a "Log your first run" card (or whichever activity your first goal is for) with Type it and Record buttons.
+**Why it matters:** An empty list on day one gives you nothing to do. Now the empty state is the first step, one tap from logging something.
+**Shareable:** yes — the empty home screen with the new card, light and dark; tapping Record.
+**Tags:** #new-feature #ui #design
 _12 files changed, 241 insertions(+), 25 deletions(-) · branch `cloving/task-112747fb7fe6`_
-status: stub
+status: enriched
 
-## 2026-12-21 14:05 · task-9ebb1688725a · 2b02759
-**What:** Save typed text before a reload, and as the page closes (#135)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
+## 2026-12-21 14:05 · assistantOS · 2b02759
+**What:** assistantOS now saves what you just typed before the app reloads or the page closes. If a save fails, Reload stays on the page and tells you instead of carrying on.
+**Why it matters:** Losing the last sentence you typed is a quick way to stop trusting an editor. Reloading for an update or closing the tab is now much less likely to cost you work.
+**Shareable:** yes — typing in a document, hitting Reload right away, and the text still being there; the message when a save fails.
+**Tags:** #bugfix #polish
 _10 files changed, 194 insertions(+), 24 deletions(-) · branch `cloving/task-9ebb1688725a`_
-status: stub
+status: enriched
 
-## 2026-12-21 13:58 · task-e6be0861f713 · c1550b0
-**What:** Onboarding: first-entry offer gets Later, Type it and Record (#36)
-**Why it matters:** _(stub — enrich me)_
-**Shareable:** ?
-**Tags:**
-_12 files changed, 217 insertions(+), 46 deletions(-) · branch `cloving/task-e6be0861f713`_
-status: stub
-
-## 2026-12-21 13:14 · movethink-app · 086d3ed
+## 2026-12-21 13:14 · movethink-app · 086d3ed, c1550b0
 **What:** The "log your first run" step in movethink's onboarding now offers three choices: Later, Type it, and Record. Before, it was record-by-voice or skip.
 **Why it matters:** Not everyone wants to talk to their phone on day one. Typing gives them a quiet way to log a first run, so fewer people skip the step entirely.
 **Shareable:** yes. The first-entry step on device showing the three buttons; tapping Type it.
